@@ -1,0 +1,221 @@
+{
+  "embodied-ai": [
+    "机器人与具身智能",
+    [
+      "cs.RO",
+      "cs.AI",
+      "cs.CV",
+      "cs.LG"
+    ],
+    {
+      "具身智能/基础模型": [
+        "embodied intelligence",
+        "embodied AI",
+        "robot foundation model",
+        "world model for robotics"
+      ],
+      "机器人操作/VLA": [
+        "vision language action",
+        "vision-language-action",
+        "robot manipulation",
+        "robotic manipulation",
+        "dexterous manipulation",
+        "robot learning",
+        "humanoid",
+        "diffusion policy"
+      ],
+      "具身导航/定位": [
+        "embodied navigation",
+        "vision-and-language navigation",
+        "visual SLAM",
+        "lidar SLAM"
+      ]
+    }
+  ],
+  "embedded-edge": [
+    "嵌入式与边缘计算",
+    [
+      "cs.AR",
+      "cs.OS",
+      "cs.DC",
+      "cs.PF",
+      "cs.NI",
+      "cs.RO",
+      "cs.LG",
+      "eess.SY",
+      "eess.SP",
+      "eess.IV"
+    ],
+    {
+      "MCU/固件/实时系统": [
+        "microcontroller",
+        "embedded systems",
+        "real-time operating system",
+        "RTOS",
+        "embedded firmware",
+        "real-time scheduling"
+      ],
+      "端侧推理/TinyML": [
+        "TinyML",
+        "on-device inference",
+        "edge inference",
+        "edge AI",
+        "embedded inference",
+        "resource-constrained devices"
+      ],
+      "嵌入式 Linux/视觉接口": [
+        "embedded Linux",
+        "image signal processor",
+        "MIPI CSI",
+        "automotive ethernet"
+      ]
+    }
+  ],
+  "llm": [
+    "大模型",
+    [
+      "cs.CL",
+      "cs.LG",
+      "cs.AI"
+    ],
+    {
+      "语言模型/训练": [
+        "large language model",
+        "large language models",
+        "language model pretraining",
+        "language foundation model",
+        "decoder-only language model",
+        "code language model"
+      ],
+      "检索/智能体": [
+        "retrieval-augmented generation",
+        "retrieval augmented generation",
+        "language model agents",
+        "LLM agent",
+        "reasoning model"
+      ],
+      "对齐/评测": [
+        "preference optimization",
+        "model alignment",
+        "instruction tuning",
+        "language model evaluation"
+      ]
+    }
+  ],
+  "multimodal-vision": [
+    "多模态与视觉",
+    [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG",
+      "cs.CL",
+      "eess.IV"
+    ],
+    {
+      "多模态模型": [
+        "multimodal language model",
+        "vision-language model",
+        "vision language model",
+        "visual reasoning",
+        "multimodal foundation model"
+      ],
+      "三维视觉/图像视频": [
+        "3D reconstruction",
+        "novel view synthesis",
+        "video generation",
+        "visual perception",
+        "image generation",
+        "camera calibration"
+      ]
+    }
+  ],
+  "ai-infrastructure": [
+    "AI 基础设施",
+    [
+      "cs.DC",
+      "cs.AR",
+      "cs.LG",
+      "cs.PF",
+      "cs.OS",
+      "cs.CL"
+    ],
+    {
+      "推理/服务": [
+        "LLM inference",
+        "LLM serving",
+        "speculative decoding",
+        "KV cache",
+        "model serving"
+      ],
+      "分布式训练/编译": [
+        "distributed training",
+        "training infrastructure",
+        "model compiler",
+        "tensor parallelism",
+        "pipeline parallelism",
+        "all-reduce",
+        "inference engine"
+      ]
+    }
+  ],
+  "chips-hardware": [
+    "芯片与硬件",
+    [
+      "cs.AR",
+      "cs.ET",
+      "eess.SP",
+      "eess.SY",
+      "cs.DC"
+    ],
+    {
+      "芯片架构/数字电路": [
+        "RISC-V",
+        "SoC architecture",
+        "chiplet",
+        "hardware accelerator",
+        "FPGA accelerator",
+        "in-memory computing",
+        "neural accelerator",
+        "hardware architecture"
+      ],
+      "软硬件协同": [
+        "hardware-software co-design",
+        "AI chip",
+        "neural processing unit",
+        "energy-efficient accelerator",
+        "hardware-aware quantization"
+      ]
+    }
+  ],
+  "interdisciplinary": [
+    "跨学科前沿",
+    [
+      "cs.RO",
+      "cs.AI",
+      "cs.LG",
+      "cs.CV",
+      "cs.GR",
+      "eess.SP",
+      "physics.comp-ph",
+      "math.NA"
+    ],
+    {
+      "科学计算/数字孪生": [
+        "scientific machine learning",
+        "AI for science",
+        "AI for scientific discovery",
+        "physics-informed neural network",
+        "digital twin",
+        "differentiable simulation"
+      ],
+      "智能感知与仿真": [
+        "neuromorphic computing",
+        "event-based vision",
+        "event camera",
+        "sim-to-real",
+        "sensor fusion",
+        "human-robot interaction"
+      ]
+    }
+  ]
+}

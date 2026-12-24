@@ -1,5 +1,5 @@
 {
-  "last_success_date": "2026-12-23",
+  "last_success_date": "2026-12-24",
   "seen": {
     "2612.15210": {
       "authors": [
@@ -55029,6 +55029,4421 @@
       "topics": {
         "embodied-ai": [
           "机器人操作/VLA"
+        ]
+      }
+    },
+    "2612.37768": {
+      "authors": [
+        "Jingyuan Cai",
+        "Balaji Padmanabhan"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-22",
+      "scores": {
+        "llm": 2
+      },
+      "survey": false,
+      "title": "(Why) Are AI Models Dishonest?",
+      "topics": {
+        "llm": [
+          "语言模型/训练"
+        ]
+      }
+    },
+    "2612.37775": {
+      "authors": [
+        "Yukai Shi",
+        "Xiaohang Zhan",
+        "Soo Ye Kim",
+        "Hyeonho Jeong",
+        "Yao-Chih Lee",
+        "Yijun Li",
+        "Yan Kang",
+        "Ding Liu",
+        "Zhe Lin",
+        "Heung-Yeung Shum",
+        "Yuqian Zhou"
+      ],
+      "day": "2026-12-24",
+      "primary": "multimodal-vision",
+      "published": "2026-12-22",
+      "scores": {
+        "multimodal-vision": 3
+      },
+      "survey": false,
+      "title": "EverMem: Online Updating and Evolving World States for Long Video Generation",
+      "topics": {
+        "multimodal-vision": [
+          "三维视觉/图像视频"
+        ]
+      }
+    },
+    "2612.37777": {
+      "authors": [
+        "Jongyoon Kim",
+        "Hyunbae Kim",
+        "Jungdam Won"
+      ],
+      "day": "2026-12-24",
+      "primary": "multimodal-vision",
+      "published": "2026-12-22",
+      "scores": {
+        "multimodal-vision": 1
+      },
+      "survey": false,
+      "title": "Painter's GS: Progressive Residual Learning for Gaussian Splatting",
+      "topics": {
+        "multimodal-vision": [
+          "三维视觉/图像视频"
+        ]
+      }
+    },
+    "2612.37822": {
+      "authors": [
+        "Rafiad Sadat Shahir",
+        "Md. Golam Rabiul Alam"
+      ],
+      "day": "2026-12-24",
+      "primary": "interdisciplinary",
+      "published": "2026-12-22",
+      "scores": {
+        "interdisciplinary": 1
+      },
+      "survey": false,
+      "title": "On Unifying Biophysical Neuronal Dynamics, Predictive Coding, and Thousand Brains Theory for Neuromorphic Systems",
+      "topics": {
+        "interdisciplinary": [
+          "智能感知与仿真"
+        ]
+      }
+    },
+    "2612.37840": {
+      "authors": [
+        "Kemal Akman",
+        "Vanessa Schwarz"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-22",
+      "scores": {
+        "llm": 2
+      },
+      "survey": false,
+      "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+      "topics": {
+        "llm": [
+          "语言模型/训练"
+        ]
+      }
+    },
+    "2612.37846": {
+      "authors": [
+        "Manasi Waghe",
+        "Mohammad Aamir Rayyan",
+        "Danish Chandargi",
+        "Raviraj Joshi"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-22",
+      "scores": {
+        "llm": 2
+      },
+      "survey": false,
+      "title": "Evaluating Language Instruction Adherence in Open-Weight LLMs for Indic Languages",
+      "topics": {
+        "llm": [
+          "语言模型/训练"
+        ]
+      }
+    },
+    "2612.37847": {
+      "authors": [
+        "Cheng Yang",
+        "Chen Shi",
+        "Li Jiang"
+      ],
+      "day": "2026-12-24",
+      "primary": "multimodal-vision",
+      "published": "2026-12-22",
+      "scores": {
+        "multimodal-vision": 1
+      },
+      "survey": false,
+      "title": "PAVE: Prompt-Aligned Video Exploration via Training-Free Inpainting-to-Video World Model",
+      "topics": {
+        "multimodal-vision": [
+          "三维视觉/图像视频"
+        ]
+      }
+    },
+    "2612.37853": {
+      "authors": [
+        "Thiago B. Pereira",
+        "Maria Laura P. V. Lima",
+        "Frederico L. Strey",
+        "Elaine C. R. de Oliveira",
+        "Frederico G. A. Comério",
+        "Hilário T. A. de Oliveira",
+        "Thiago M. Paixão"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-22",
+      "scores": {
+        "llm": 3
+      },
+      "survey": false,
+      "title": "Multimodal Retrieval-Augmented Generation for Brazilian Regulatory Documents: A Case Study with Multi-Hop, Table and Image Questions",
+      "topics": {
+        "llm": [
+          "检索/智能体"
+        ]
+      }
+    },
+    "2612.37856": {
+      "authors": [
+        "José Matos",
+        "Catarina Silva",
+        "Hugo Gonçalo Oliveira"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-22",
+      "scores": {
+        "llm": 2
+      },
+      "survey": false,
+      "title": "Generating Data for Evidence-Grounded Scientific Question Answering",
+      "topics": {
+        "llm": [
+          "语言模型/训练"
+        ]
+      }
+    },
+    "2612.37882": {
+      "authors": [
+        "Mohammadreza Armandpour",
+        "Songfang Han",
+        "Iman Mirzadeh",
+        "Fartash Faghri",
+        "Keivan Alizadeh",
+        "Parshin Shojaee",
+        "Mohammad Hossein Sekhavat",
+        "David Harrison",
+        "Duc N. M Hoang",
+        "Minsik Cho",
+        "Mehrdad Farajtabar"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-22",
+      "scores": {
+        "llm": 6
+      },
+      "survey": false,
+      "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
+      "topics": {
+        "llm": [
+          "语言模型/训练"
+        ]
+      }
+    },
+    "2612.37883": {
+      "authors": [
+        "Amina Imam Abubakar",
+        "Falalu Ibrahim Lawan"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-22",
+      "scores": {
+        "llm": 2
+      },
+      "survey": false,
+      "title": "HausaPref: Toward LLM Alignment in Hausa with a Native-Speaker Preference Dataset",
+      "topics": {
+        "llm": [
+          "语言模型/训练"
+        ]
+      }
+    },
+    "2612.37895": {
+      "authors": [
+        "Mujing Li"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-22",
+      "scores": {
+        "llm": 1
+      },
+      "survey": false,
+      "title": "Efficient Assertion Judgment Needs More than a Good Detector: A Measurement Audit of Budget-Constrained Agentic Verification",
+      "topics": {
+        "llm": [
+          "检索/智能体"
+        ]
+      }
+    },
+    "2612.37936": {
+      "authors": [
+        "Yilber Díaz Morera",
+        "Julián Bojaca Mejía",
+        "Fernando Díaz Morera",
+        "Emiliano Rodríguez Arango"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-22",
+      "scores": {
+        "llm": 3
+      },
+      "survey": false,
+      "title": "Mapper-Based Chunking for Retrieval-Augmented Generation: A Topological Approach to Text Segmentation",
+      "topics": {
+        "llm": [
+          "检索/智能体"
+        ]
+      }
+    },
+    "2612.37939": {
+      "authors": [
+        "Lev Zyurikov",
+        "Maria Khodorchenko"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-22",
+      "scores": {
+        "llm": 3
+      },
+      "survey": false,
+      "title": "One Session or Many? Comparing How LLM Agents Search Code for Specification Violations",
+      "topics": {
+        "llm": [
+          "检索/智能体"
+        ]
+      }
+    },
+    "2612.37956": {
+      "authors": [
+        "Serhii Zabolotnii"
+      ],
+      "day": "2026-12-24",
+      "primary": "interdisciplinary",
+      "published": "2026-12-22",
+      "scores": {
+        "interdisciplinary": 1
+      },
+      "survey": false,
+      "title": "From Open-World Ontologies to Runtime Assurance Contracts: An Event-Sourced Knowledge Graph Architecture",
+      "topics": {
+        "interdisciplinary": [
+          "科学计算/数字孪生"
+        ]
+      }
+    },
+    "2612.38009": {
+      "authors": [
+        "Devon Yanitski"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-22",
+      "scores": {
+        "llm": 6
+      },
+      "survey": false,
+      "title": "Reasoning in Large Language Models Causes More Utilitarian Judgments",
+      "topics": {
+        "llm": [
+          "语言模型/训练"
+        ]
+      }
+    },
+    "2612.38027": {
+      "authors": [
+        "Haochen Pan",
+        "Ryan Chard",
+        "Song Young Oh",
+        "Suman Raj",
+        "Hai Duc Nguyen",
+        "Kyle Chard",
+        "Ian Foster"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-22",
+      "scores": {
+        "llm": 2
+      },
+      "survey": false,
+      "title": "RushHour: A Recovery Framework and Correctness Benchmark for LLM-Based Repair of HPC Workflows",
+      "topics": {
+        "llm": [
+          "语言模型/训练"
+        ]
+      }
+    },
+    "2612.38030": {
+      "authors": [
+        "Anastasios Sidiropoulos",
+        "Gonçalo Ferreira",
+        "Sangeeth Kochanthara",
+        "Bram Veenboer",
+        "Shashikant Ilager"
+      ],
+      "day": "2026-12-24",
+      "primary": "ai-infrastructure",
+      "published": "2026-12-22",
+      "scores": {
+        "ai-infrastructure": 3
+      },
+      "survey": false,
+      "title": "Software-Defined Temporal Super-Resolution of GPU Power Sensing for LLM Inference",
+      "topics": {
+        "ai-infrastructure": [
+          "推理/服务"
+        ]
+      }
+    },
+    "2612.38033": {
+      "authors": [
+        "Thassilo M. Schiepanski",
+        "Yauhen Shulitski"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-22",
+      "scores": {
+        "llm": 2
+      },
+      "survey": false,
+      "title": "Beyond Markup: Interactivity-Aware DOM Filtering for LLM-Based Web Agents",
+      "topics": {
+        "llm": [
+          "语言模型/训练"
+        ]
+      }
+    },
+    "2612.38044": {
+      "authors": [
+        "Zhisheng Tang",
+        "Mayank Kejriwal"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-22",
+      "scores": {
+        "llm": 6
+      },
+      "survey": false,
+      "title": "Pseudonymized entity resolution with large language models",
+      "topics": {
+        "llm": [
+          "语言模型/训练"
+        ]
+      }
+    },
+    "2612.38047": {
+      "authors": [
+        "Max Choly",
+        "Denis Dubynin",
+        "Michal Valko",
+        "Carina Sadova",
+        "Vasily Sumanov"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-22",
+      "scores": {
+        "llm": 1
+      },
+      "survey": false,
+      "title": "Liquid Reputation for a World of Agents: Newcomer Exploration, Revocation, and the Cost of Re-entry",
+      "topics": {
+        "llm": [
+          "检索/智能体"
+        ]
+      }
+    },
+    "2612.38051": {
+      "authors": [
+        "Andrius Tamošiūnas"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-22",
+      "scores": {
+        "llm": 3
+      },
+      "survey": false,
+      "title": "Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics",
+      "topics": {
+        "llm": [
+          "语言模型/训练",
+          "检索/智能体"
+        ]
+      }
+    },
+    "2612.38052": {
+      "authors": [
+        "Amlan Audri",
+        "Sakib Abrar Hossain",
+        "Md. Shaheenur Islam Sumon",
+        "Maqsud Hossain",
+        "Susu M. Zughaier",
+        "Muhammad E. H. Chowdhury"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-22",
+      "scores": {
+        "llm": 1
+      },
+      "survey": false,
+      "title": "BG-AGT: Natural Language Driven Agentic Orchestration for End to End Bacterial Comparative Genomics",
+      "topics": {
+        "llm": [
+          "语言模型/训练"
+        ]
+      }
+    },
+    "2612.38062": {
+      "authors": [
+        "Yi Lin",
+        "Guanye Li",
+        "Hanyuan Zhu",
+        "Kuai Fang"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-22",
+      "scores": {
+        "llm": 2
+      },
+      "survey": false,
+      "title": "SMASH: Structured Memory from Agent Session Hypergraphs",
+      "topics": {
+        "llm": [
+          "语言模型/训练",
+          "检索/智能体"
+        ]
+      }
+    },
+    "2612.38093": {
+      "authors": [
+        "Sukbin Lim",
+        "Jung-Hoon Kim",
+        "Seungjae Moon",
+        "Junseo Cha",
+        "Dongjin Seo",
+        "Jongho Kim",
+        "Hunjong Lee",
+        "Jinwon Lee",
+        "Joo-Young Kim"
+      ],
+      "day": "2026-12-24",
+      "primary": "ai-infrastructure",
+      "published": "2026-12-23",
+      "scores": {
+        "ai-infrastructure": 1
+      },
+      "survey": false,
+      "title": "Adelia: A 4nm LLM Processing Unit with Streamlined Dataflow and Dual-Mode Parallelism for Maximizing Hardware Efficiency",
+      "topics": {
+        "ai-infrastructure": [
+          "推理/服务"
+        ]
+      }
+    },
+    "2612.38115": {
+      "authors": [
+        "Nir Paz",
+        "Keshav Pradeep",
+        "Narendran Raghavan",
+        "Ashley Nikirk",
+        "Yashraj Basavaraj Patil",
+        "Mohit Gupta"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 2
+      },
+      "survey": false,
+      "title": "SkillSpector: A Pre-Publication Security Control for Agent Skills",
+      "topics": {
+        "llm": [
+          "语言模型/训练",
+          "检索/智能体"
+        ]
+      }
+    },
+    "2612.38122": {
+      "authors": [
+        "Anjali Parashar",
+        "Apoorva Sharma",
+        "Heng Yang",
+        "Wenhao Ding",
+        "Zheng Lian",
+        "Chenyu Zhang",
+        "Boris Ivanovic",
+        "Chuchu Fan",
+        "Marco Pavone",
+        "Rachel Luo"
+      ],
+      "day": "2026-12-24",
+      "primary": "embodied-ai",
+      "published": "2026-12-23",
+      "scores": {
+        "embodied-ai": 1
+      },
+      "survey": false,
+      "title": "VALID: Validation Aware Leaf Influence-weighted Data Mixing for Physical AI Fine-tuning",
+      "topics": {
+        "embodied-ai": [
+          "机器人操作/VLA"
+        ]
+      }
+    },
+    "2612.38124": {
+      "authors": [
+        "Indu Kant Deo",
+        "Tushar Kant Deo",
+        "Akash Venkateshwaran",
+        "Rajeev K. Jaiman"
+      ],
+      "day": "2026-12-24",
+      "primary": "interdisciplinary",
+      "published": "2026-12-23",
+      "scores": {
+        "interdisciplinary": 3
+      },
+      "survey": false,
+      "title": "DIVE: A Differentiable Digital Twin for Integrated Voyage Exposure Minimization via Adaptive Ship-Speed Optimization",
+      "topics": {
+        "interdisciplinary": [
+          "科学计算/数字孪生"
+        ]
+      }
+    },
+    "2612.38127": {
+      "authors": [
+        "Hoseong Kim",
+        "Jay Shim",
+        "Junwon Son",
+        "Rakwon Choi",
+        "Younggi Kim",
+        "Hyungmo Koo",
+        "Seokjun Lee",
+        "Myeongsu Kang",
+        "Areum Kim",
+        "Wonseop Lee"
+      ],
+      "day": "2026-12-24",
+      "primary": "embodied-ai",
+      "published": "2026-12-23",
+      "scores": {
+        "embodied-ai": 1
+      },
+      "survey": false,
+      "title": "Propose, then Execute: A Fine-Tuned VLM Navigator with a Lattice Map Executor for Human-Aware VLN",
+      "topics": {
+        "embodied-ai": [
+          "具身导航/定位"
+        ]
+      }
+    },
+    "2612.38128": {
+      "authors": [
+        "Mohammad M Maheri",
+        "Alberto Centelles Hidalgo",
+        "Hamed Haddadi",
+        "Alex Davidson"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 2
+      },
+      "survey": false,
+      "title": "Verifiable Disclosure Necessity for Tool-Using Agents via Zero-Knowledge Proofs",
+      "topics": {
+        "llm": [
+          "语言模型/训练",
+          "检索/智能体"
+        ]
+      }
+    },
+    "2612.38134": {
+      "authors": [
+        "Prince Larbi Ampofo",
+        "Sepehr Salem Ghahfarokhi",
+        "Sergey Plis",
+        "Mohammed Alser"
+      ],
+      "day": "2026-12-24",
+      "primary": "multimodal-vision",
+      "published": "2026-12-23",
+      "scores": {
+        "multimodal-vision": 1
+      },
+      "survey": false,
+      "title": "Trust Me, I'm the Chief: Rank Overrides Relevant Expertise in VLMs on Brain MRI",
+      "topics": {
+        "multimodal-vision": [
+          "多模态模型"
+        ]
+      }
+    },
+    "2612.38161": {
+      "authors": [
+        "Sahar Rahimi Malakshan",
+        "Mohammad Saeed Ebrahimi Saadabadi",
+        "Ali Dabouei",
+        "Nasser Nasrabadi",
+        "Jeremy M. Dawson"
+      ],
+      "day": "2026-12-24",
+      "primary": "multimodal-vision",
+      "published": "2026-12-23",
+      "scores": {
+        "multimodal-vision": 1
+      },
+      "survey": false,
+      "title": "Learning Paired Image-Text Modes for Multimodal Dataset Distillation",
+      "topics": {
+        "multimodal-vision": [
+          "多模态模型"
+        ]
+      }
+    },
+    "2612.38162": {
+      "authors": [
+        "Xirui Teng",
+        "Ziqing Chang",
+        "Tianyu Luan",
+        "Kang Dang",
+        "Hongxing Wang",
+        "Jingjing Meng",
+        "Junsong Yuan",
+        "Nan Xi"
+      ],
+      "day": "2026-12-24",
+      "primary": "multimodal-vision",
+      "published": "2026-12-23",
+      "scores": {
+        "multimodal-vision": 2
+      },
+      "survey": false,
+      "title": "Structured Kinematic Routing for Unified Action Difference Reasoning",
+      "topics": {
+        "multimodal-vision": [
+          "多模态模型"
+        ]
+      }
+    },
+    "2612.38163": {
+      "authors": [
+        "Wanqi Zhong",
+        "Tianyu Xin",
+        "Jiankun Zhong",
+        "Haoran Liao",
+        "Heyang Yu",
+        "Haomin Li",
+        "Mingkang Zhang",
+        "Xiaobiao Du",
+        "Jie Tan",
+        "Yiming Wang",
+        "Haotian Shen",
+        "Bo Peng",
+        "Zizhuo Wang",
+        "Weitao Xiong",
+        "Kexu Li",
+        "Zhenyi Yang",
+        "Zhenyu Yang",
+        "Jiakang Jin",
+        "Chi Wan",
+        "Liyi Luo",
+        "Yongliang Shi",
+        "Haoxi Ran",
+        "Xiaoyu Tian",
+        "Haozhe Lou",
+        "Yiming Li"
+      ],
+      "day": "2026-12-24",
+      "primary": "embodied-ai",
+      "published": "2026-12-23",
+      "scores": {
+        "embodied-ai": 1
+      },
+      "survey": false,
+      "title": "Litchi: A Multiscale Agentic Simulator for Physical AI",
+      "topics": {
+        "embodied-ai": [
+          "具身智能/基础模型"
+        ]
+      }
+    },
+    "2612.38175": {
+      "authors": [
+        "Yuyang Xia",
+        "Ruixuan Liu",
+        "Liang Zhao",
+        "Li Xiong"
+      ],
+      "day": "2026-12-24",
+      "primary": "ai-infrastructure",
+      "published": "2026-12-23",
+      "scores": {
+        "ai-infrastructure": 3,
+        "llm": 2
+      },
+      "survey": false,
+      "title": "TopicGate: Data Minimization through Knowledge Delegation for Remote LLM Inference",
+      "topics": {
+        "ai-infrastructure": [
+          "推理/服务"
+        ],
+        "llm": [
+          "语言模型/训练"
+        ]
+      }
+    },
+    "2612.38204": {
+      "authors": [
+        "Zhengcheng Wang",
+        "Jiahao Wu",
+        "Ka Yiu Lee",
+        "Xianliang Wang",
+        "Wenhao Yu",
+        "Xinyi Yang",
+        "Wentao Zhou",
+        "Zhe Ni",
+        "Hanlin Yang",
+        "Liwen Zhu",
+        "Weiming Liu",
+        "Stefano V. Albrecht",
+        "Yitao Liang",
+        "Haobo Fu"
+      ],
+      "day": "2026-12-24",
+      "primary": "multimodal-vision",
+      "published": "2026-12-23",
+      "scores": {
+        "multimodal-vision": 1
+      },
+      "survey": false,
+      "title": "Self-Taught Policy Improvement for Vision-Language Game Agents",
+      "topics": {
+        "multimodal-vision": [
+          "多模态模型"
+        ]
+      }
+    },
+    "2612.38215": {
+      "authors": [
+        "Wenxin Xu",
+        "Taotao Wang",
+        "Weizhi Meng",
+        "Bin Cao",
+        "Xiaoxiao Wu"
+      ],
+      "day": "2026-12-24",
+      "primary": "ai-infrastructure",
+      "published": "2026-12-23",
+      "scores": {
+        "ai-infrastructure": 3
+      },
+      "survey": false,
+      "title": "What Verifiers Miss and What They Must Tolerate in Sharded LLM Inference",
+      "topics": {
+        "ai-infrastructure": [
+          "推理/服务"
+        ]
+      }
+    },
+    "2612.38234": {
+      "authors": [
+        "Wentao Lu",
+        "Li Wan",
+        "Jesse Clark"
+      ],
+      "day": "2026-12-24",
+      "primary": "ai-infrastructure",
+      "published": "2026-12-23",
+      "scores": {
+        "ai-infrastructure": 1
+      },
+      "survey": false,
+      "title": "DASH: Drafting from Activations and State of Hybrids",
+      "topics": {
+        "ai-infrastructure": [
+          "推理/服务"
+        ]
+      }
+    },
+    "2612.38240": {
+      "authors": [
+        "Jaehun Kim",
+        "Jungwoon Kang",
+        "Jongyoo Kim"
+      ],
+      "day": "2026-12-24",
+      "primary": "multimodal-vision",
+      "published": "2026-12-23",
+      "scores": {
+        "multimodal-vision": 3
+      },
+      "survey": false,
+      "title": "GRACE: Generalizable Camera-Agnostic Ray Encoding for 3D Reconstruction",
+      "topics": {
+        "multimodal-vision": [
+          "三维视觉/图像视频"
+        ]
+      }
+    },
+    "2612.38243": {
+      "authors": [
+        "Zhuoyuan Yang",
+        "Zengshi Wang",
+        "Wenbin Liao",
+        "Jun Han"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "ai-infrastructure": 1,
+        "llm": 2
+      },
+      "survey": false,
+      "title": "DynAI: Coupled Dynamic Behavior Synthesis for Frontier LLM System Simulation",
+      "topics": {
+        "ai-infrastructure": [
+          "推理/服务"
+        ],
+        "llm": [
+          "语言模型/训练"
+        ]
+      }
+    },
+    "2612.38250": {
+      "authors": [
+        "Jun Zhao",
+        "Mouxiao Bian",
+        "Jiayuan Chen",
+        "Gaopeng Wang",
+        "Lu Lu",
+        "Yun Zhong",
+        "Wenrao Pang",
+        "Chuchu Jiang",
+        "Jinru Ding",
+        "Jie Xu"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 6
+      },
+      "survey": false,
+      "title": "CTLR-Bench: Evaluating Large Language Models Across Clinical Trial Lifecycle Research",
+      "topics": {
+        "llm": [
+          "语言模型/训练"
+        ]
+      }
+    },
+    "2612.38254": {
+      "authors": [
+        "Xuehan Hou",
+        "Meng Fan",
+        "Pengchong Qiao",
+        "Zesen Cheng",
+        "Yian Zhao",
+        "Lei Zhu",
+        "Kaiwen Cheng",
+        "Chang Liu",
+        "Jie Chen"
+      ],
+      "day": "2026-12-24",
+      "primary": "multimodal-vision",
+      "published": "2026-12-23",
+      "scores": {
+        "multimodal-vision": 3
+      },
+      "survey": false,
+      "title": "Anchor Frame Bridging for Coherent First-Last Frame Video Generation",
+      "topics": {
+        "multimodal-vision": [
+          "三维视觉/图像视频"
+        ]
+      }
+    },
+    "2612.38268": {
+      "authors": [
+        "Hanling Tian",
+        "Xuehao Cui",
+        "Kaishen Wang",
+        "Xiaolin Huang",
+        "Heng Huang"
+      ],
+      "day": "2026-12-24",
+      "primary": "ai-infrastructure",
+      "published": "2026-12-23",
+      "scores": {
+        "ai-infrastructure": 1
+      },
+      "survey": false,
+      "title": "Edit-Path Cache Repair for Long-Context Editing",
+      "topics": {
+        "ai-infrastructure": [
+          "推理/服务"
+        ]
+      }
+    },
+    "2612.38272": {
+      "authors": [
+        "Ojas Nimase",
+        "Xinyan Xie",
+        "Yue Zhao",
+        "Yushun Dong"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 2
+      },
+      "survey": false,
+      "title": "Where Should a Financial Language Model Spend Its Compute?",
+      "topics": {
+        "llm": [
+          "语言模型/训练"
+        ]
+      }
+    },
+    "2612.38286": {
+      "authors": [
+        "Ramy Atawia"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 6
+      },
+      "survey": false,
+      "title": "Towards Optimal Rule-Compliant Legal Decisions: Pairing Large Language Models with Numerical Solvers",
+      "topics": {
+        "llm": [
+          "语言模型/训练"
+        ]
+      }
+    },
+    "2612.38295": {
+      "authors": [
+        "Wenhao Li",
+        "Jiamei Li",
+        "Yanxin Yang",
+        "Ming Hu",
+        "Geguang Pu"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 2
+      },
+      "survey": false,
+      "title": "Route by Think, Not Just Semantics: LLM Routing via Cognitive Embeddings",
+      "topics": {
+        "llm": [
+          "语言模型/训练"
+        ]
+      }
+    },
+    "2612.38303": {
+      "authors": [
+        "Langyong Shi",
+        "Pengfei Wang",
+        "Runru Zhang",
+        "Chengjin Pi",
+        "Yulong Zhao",
+        "Zhengxu Hou",
+        "Shuo Gao",
+        "Wenli Li",
+        "Lingfei Liao",
+        "Qiangang Zhu",
+        "Wei Cheng",
+        "Chaojie Dong",
+        "Xinyi Quan",
+        "Zixin Ye",
+        "Yongchao Huang",
+        "Chunle Gao",
+        "Yi He",
+        "Yuhang Li",
+        "Tongyu Wei",
+        "Zhiyu Sun",
+        "Huaxia Xia",
+        "Xiaoxiao Hu"
+      ],
+      "day": "2026-12-24",
+      "primary": "embodied-ai",
+      "published": "2026-12-23",
+      "scores": {
+        "embodied-ai": 3
+      },
+      "survey": false,
+      "title": "DexGauge: Benchmarking Dexterous Manipulation Beyond Task Success",
+      "topics": {
+        "embodied-ai": [
+          "机器人操作/VLA"
+        ]
+      }
+    },
+    "2612.38307": {
+      "authors": [
+        "Pin-Yen Chiu",
+        "Jiang Liu",
+        "Jun-Cheng Chen"
+      ],
+      "day": "2026-12-24",
+      "primary": "multimodal-vision",
+      "published": "2026-12-23",
+      "scores": {
+        "multimodal-vision": 3
+      },
+      "survey": false,
+      "title": "MemReVeil: Agentic Predictive Multimodal Memory with Recursive Self-Improvement for Out-of-Sight Video Generation",
+      "topics": {
+        "multimodal-vision": [
+          "三维视觉/图像视频"
+        ]
+      }
+    },
+    "2612.38314": {
+      "authors": [
+        "Bogdan I. Gavrea",
+        "Spring Berman",
+        "Joel Nishimura"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 1
+      },
+      "survey": false,
+      "title": "Pruning Control for AI Swarms",
+      "topics": {
+        "llm": [
+          "检索/智能体"
+        ]
+      }
+    },
+    "2612.38319": {
+      "authors": [
+        "Ningyu Xu",
+        "Xuanjing Huang",
+        "Xipeng Qiu"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 6
+      },
+      "survey": false,
+      "title": "Context-induced functional states configure flexible computation in large language models",
+      "topics": {
+        "llm": [
+          "语言模型/训练"
+        ]
+      }
+    },
+    "2612.38322": {
+      "authors": [
+        "Yu Li",
+        "Zhao Zhang",
+        "Juncheng Zhou",
+        "Zulong Chen",
+        "Yuyu Yin",
+        "Yan Zen",
+        "Chuanfei Xu",
+        "Jia Xu",
+        "Tsz Nam Chan"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 2
+      },
+      "survey": false,
+      "title": "CRRBench: Benchmarking LLMs on Rule-Conditioned Contract Risk Review",
+      "topics": {
+        "llm": [
+          "语言模型/训练"
+        ]
+      }
+    },
+    "2612.38323": {
+      "authors": [
+        "Shaivi Nandi",
+        "H. Rohan Kamath",
+        "Madhav Rao"
+      ],
+      "day": "2026-12-24",
+      "primary": "chips-hardware",
+      "published": "2026-12-23",
+      "scores": {
+        "chips-hardware": 3
+      },
+      "survey": false,
+      "title": "EvoFFT: Evolutionary Multi-Objective Design Space Exploration of Mixed-Precision FFT Architectures for RISC-V Systems",
+      "topics": {
+        "chips-hardware": [
+          "芯片架构/数字电路"
+        ]
+      }
+    },
+    "2612.38324": {
+      "authors": [
+        "Zhiping Zhou",
+        "Hanqi Lyu",
+        "Runhe Lai",
+        "Yanqi Wu",
+        "Kanghao Chen",
+        "Jiechao Guan",
+        "Ruixuan Wang"
+      ],
+      "day": "2026-12-24",
+      "primary": "multimodal-vision",
+      "published": "2026-12-23",
+      "scores": {
+        "multimodal-vision": 3
+      },
+      "survey": false,
+      "title": "Boosting Class-Incremental Learning with Vision-Language Model via Test-Time Calibration",
+      "topics": {
+        "multimodal-vision": [
+          "多模态模型"
+        ]
+      }
+    },
+    "2612.38337": {
+      "authors": [
+        "Dongyun Zou",
+        "Yixin Dong",
+        "Junxian Guo",
+        "Song Bian",
+        "Hongyi Jin",
+        "Yahui Cui",
+        "Avery Huang",
+        "Mengmeng Sun",
+        "Alan Wang",
+        "Junlin Liu",
+        "Haozheng Fan",
+        "Zihao Ye",
+        "Junru Shao",
+        "Ruyi Xu",
+        "Xingyang Li",
+        "Sihao Liu",
+        "Xiaoyu Zhang",
+        "Lesheng Jin",
+        "Jiacheng Yang",
+        "Tianqi Chen",
+        "Luis Ceze",
+        "Song Han",
+        "Ligeng Zhu"
+      ],
+      "day": "2026-12-24",
+      "primary": "multimodal-vision",
+      "published": "2026-12-23",
+      "scores": {
+        "multimodal-vision": 1
+      },
+      "survey": false,
+      "title": "KDA: Kernel Design Agents",
+      "topics": {
+        "multimodal-vision": [
+          "三维视觉/图像视频"
+        ]
+      }
+    },
+    "2612.38339": {
+      "authors": [
+        "Samyak Rawlekar",
+        "Yuanwei Wu",
+        "Zhiyuan Ruan",
+        "Paribesh Regmi",
+        "Pallav Patel",
+        "Hongcheng Wang",
+        "Narendra Ahuja"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 2
+      },
+      "survey": false,
+      "title": "Composed Document Image Retrieval via Edit-Localized Patch Prediction",
+      "topics": {
+        "llm": [
+          "语言模型/训练"
+        ]
+      }
+    },
+    "2612.38351": {
+      "authors": [
+        "Xiaolong Sun",
+        "Liang Chen"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 4
+      },
+      "survey": false,
+      "title": "AdaMem: Adaptive Memory Selection and Ordering for LLM Agents via Reinforcement Learning",
+      "topics": {
+        "llm": [
+          "语言模型/训练",
+          "检索/智能体"
+        ]
+      }
+    },
+    "2612.38356": {
+      "authors": [
+        "Yangmin Li",
+        "Mingyuan Ma",
+        "Zheyu Fu",
+        "Yueying Li",
+        "Pantea Zardoshti",
+        "Balaram Buddharaju",
+        "Patrice Castonguay",
+        "Kaixi Matteo Chen",
+        "Pietro Cicotti",
+        "Kaunil Dhruv",
+        "Akhil Goel",
+        "Jacob Hinkle",
+        "Grace Ho",
+        "Peiheng Hu",
+        "Po-Han Huang",
+        "Chien-Chun Hung",
+        "Wonchan Lee",
+        "Kyle Liang",
+        "Julien Lin",
+        "Simeng Liu",
+        "Liqiang Lu",
+        "Ashwin Nanjappa",
+        "Zachary Patel",
+        "Rohith Reddy Rachala",
+        "Rajasi Saha",
+        "Alex Settle",
+        "Fan Shi",
+        "Iman Tabrizian",
+        "Jun Wan",
+        "Shu Wang",
+        "Xiao Wang",
+        "Yiqi Xue",
+        "Shu-Hao Yeh",
+        "Dongfeng Yu",
+        "Chulian Zhang",
+        "Guiju Zhang",
+        "Octi Zhang",
+        "Yanxin Zhang"
+      ],
+      "day": "2026-12-24",
+      "primary": "ai-infrastructure",
+      "published": "2026-12-23",
+      "scores": {
+        "ai-infrastructure": 4
+      },
+      "survey": false,
+      "title": "Atrium: Toward Oracle-Level KV Cache Management",
+      "topics": {
+        "ai-infrastructure": [
+          "推理/服务"
+        ]
+      }
+    },
+    "2612.38369": {
+      "authors": [
+        "Boyang Cai",
+        "Shihang Weng",
+        "Qiwei Liang",
+        "Zhengtu Liang",
+        "Xiangyu Chen",
+        "Wenjie Zhang",
+        "Yu Yan",
+        "Jiawei Li",
+        "Xinping Huang",
+        "Renjing Xu"
+      ],
+      "day": "2026-12-24",
+      "primary": "embodied-ai",
+      "published": "2026-12-23",
+      "scores": {
+        "embodied-ai": 3
+      },
+      "survey": false,
+      "title": "HIVE: History-Initialized Visuomotor Evolution with a Compact Visual Bottleneck for Robotic Manipulation",
+      "topics": {
+        "embodied-ai": [
+          "机器人操作/VLA"
+        ]
+      }
+    },
+    "2612.38370": {
+      "authors": [
+        "Wenjun Peng",
+        "Fangfang Yuan",
+        "Yu Liu",
+        "Rushan Geng",
+        "Zhiwei Yang",
+        "Hongchao Wang",
+        "Cong Cao",
+        "Yanbing Liu"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 2
+      },
+      "survey": false,
+      "title": "APP-DetectLLM: Anti-Parallel Probability for Zero-Shot Detection of LLM-Generated Text",
+      "topics": {
+        "llm": [
+          "语言模型/训练"
+        ]
+      }
+    },
+    "2612.38377": {
+      "authors": [
+        "QingChang Ma",
+        "Hui Ma",
+        "Fei Xing",
+        "Yang Xu",
+        "Yang Jiao"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 2
+      },
+      "survey": false,
+      "title": "Trace Bilevel Skills: Learning Reusable Agent Skills from Execution Traces",
+      "topics": {
+        "llm": [
+          "语言模型/训练",
+          "检索/智能体"
+        ]
+      }
+    },
+    "2612.38390": {
+      "authors": [
+        "Siqi Luo",
+        "Yuanjun Zhou",
+        "Zhenglin Yan",
+        "Zhuohao Cao",
+        "Chun Ouyang"
+      ],
+      "day": "2026-12-24",
+      "primary": "multimodal-vision",
+      "published": "2026-12-23",
+      "scores": {
+        "multimodal-vision": 3
+      },
+      "survey": false,
+      "title": "S3D-CLIP: Syntactically-Steered Subspace Distillation for Compositional Vision-Language Models",
+      "topics": {
+        "multimodal-vision": [
+          "多模态模型"
+        ]
+      }
+    },
+    "2612.38396": {
+      "authors": [
+        "Zhiqi Xia",
+        "Yihuan Wang",
+        "Jinlong Hu",
+        "Yikang Zhou",
+        "Congliang Li",
+        "Junjie Yao",
+        "Chao Lu",
+        "Huanran Wang",
+        "Zhiyong Cui",
+        "Shunping Ji"
+      ],
+      "day": "2026-12-24",
+      "primary": "embodied-ai",
+      "published": "2026-12-23",
+      "scores": {
+        "embodied-ai": 1
+      },
+      "survey": false,
+      "title": "Driving-OPD: Learning Complementary Driving Experts with Reward Variance-Aware RL and On-Policy Distillation",
+      "topics": {
+        "embodied-ai": [
+          "机器人操作/VLA"
+        ]
+      }
+    },
+    "2612.38400": {
+      "authors": [
+        "Lu Dong",
+        "Deep Patel",
+        "Iain Melvin",
+        "Ruiqi Xian",
+        "Xiao Wang",
+        "Martin Renqiang Min",
+        "Ifeoma Nwogu"
+      ],
+      "day": "2026-12-24",
+      "primary": "embodied-ai",
+      "published": "2026-12-23",
+      "scores": {
+        "embodied-ai": 1
+      },
+      "survey": false,
+      "title": "AnticipSteer: Closed-Loop Anticipatory Steering of Motion Diffusion in Real Crowds",
+      "topics": {
+        "embodied-ai": [
+          "机器人操作/VLA"
+        ]
+      }
+    },
+    "2612.38409": {
+      "authors": [
+        "Yunhao Liang",
+        "Li Meng",
+        "Shiwen Ni"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 1
+      },
+      "survey": false,
+      "title": "When Useful Experience Fails Silently: Applicability Boundaries and Selective Adaptation of Agent Memory in Evolving Environments",
+      "topics": {
+        "llm": [
+          "检索/智能体"
+        ]
+      }
+    },
+    "2612.38412": {
+      "authors": [
+        "Kumar Sanatan",
+        "Ayush Kumar Singh",
+        "Satendra Kumar",
+        "Sarmistha Das",
+        "Sriparna Saha"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 3
+      },
+      "survey": false,
+      "title": "How Many Samples Does an LLM Agent Need to Play a Mixed Equilibrium?",
+      "topics": {
+        "llm": [
+          "检索/智能体"
+        ]
+      }
+    },
+    "2612.38416": {
+      "authors": [
+        "Tianhua Xia",
+        "Kai Zhang",
+        "Xinyuan Zhang",
+        "Stefano Ambrogio",
+        "Jieyu Lin",
+        "Sai Qian Zhang",
+        "Xin Luna Dong",
+        "Barbara De Salvo",
+        "Chiao Liu",
+        "Ziyun Li"
+      ],
+      "day": "2026-12-24",
+      "primary": "multimodal-vision",
+      "published": "2026-12-23",
+      "scores": {
+        "multimodal-vision": 1
+      },
+      "survey": false,
+      "title": "Exploiting Long-Horizon Temporal Redundancy in Video Streams to Build Compact Visual Memory for Intelligent Assistants",
+      "topics": {
+        "multimodal-vision": [
+          "多模态模型"
+        ]
+      }
+    },
+    "2612.38437": {
+      "authors": [
+        "Youngjin Hong",
+        "Tian Xie",
+        "Mingen Li",
+        "Hantao Ye",
+        "Ross Worobel",
+        "Houjian Yu",
+        "Yang Zhao",
+        "Changhyun Choi"
+      ],
+      "day": "2026-12-24",
+      "primary": "embodied-ai",
+      "published": "2026-12-23",
+      "scores": {
+        "embodied-ai": 3
+      },
+      "survey": false,
+      "title": "NUDGE: Efficient Structured Action Correction for Vision-Language-Action Models under Latency",
+      "topics": {
+        "embodied-ai": [
+          "机器人操作/VLA"
+        ]
+      }
+    },
+    "2612.38452": {
+      "authors": [
+        "Mohamed Amine Merzouk",
+        "Adam Oberman"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 1
+      },
+      "survey": false,
+      "title": "What the logit lens shows about continuous thoughts, and what it misses",
+      "topics": {
+        "llm": [
+          "检索/智能体"
+        ]
+      }
+    },
+    "2612.38455": {
+      "authors": [
+        "Weijie Wang",
+        "Donny Y. Chen",
+        "Zeyu Zhang",
+        "Duochao Shi",
+        "Akide Liu",
+        "Biao Wu",
+        "Jianfei Cai",
+        "Bohan Zhuang"
+      ],
+      "day": "2026-12-24",
+      "primary": "multimodal-vision",
+      "published": "2026-12-23",
+      "scores": {
+        "multimodal-vision": 1
+      },
+      "survey": false,
+      "title": "ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS",
+      "topics": {
+        "multimodal-vision": [
+          "三维视觉/图像视频"
+        ]
+      }
+    },
+    "2612.38463": {
+      "authors": [
+        "Xing Zhang",
+        "Guanghui Wang",
+        "Yanwei Cui",
+        "Ziyuan Li",
+        "Wei Qiu",
+        "Fangwei Han",
+        "Bing Zhu",
+        "Peiyang He"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 1
+      },
+      "survey": false,
+      "title": "Skill Lock-In: Silent Retirement Failures in Self-Evolving LLM Skill Libraries",
+      "topics": {
+        "llm": [
+          "检索/智能体"
+        ]
+      }
+    },
+    "2612.38467": {
+      "authors": [
+        "Blessing Ngozi Uzor",
+        "Umar Faruk Abdullahi",
+        "Abdulhamid Abubakar",
+        "Oyinkansola Onwuchekwa",
+        "Falalu Ibrahim Lawan",
+        "Nuhu Ibrahim",
+        "Amanuel Gizachew Abebe",
+        "Alfred Malengo Kondoro",
+        "Daud Abolade",
+        "Tadesse Destaw Belay",
+        "Sukairaj Hafiz Imam",
+        "Seid Muhie Yimam",
+        "Shamsuddeen Hassan Muhammad"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 6
+      },
+      "survey": false,
+      "title": "AfriNameBench: Evaluating Cultural Understanding and Fairness of Large Language Models on African Personal Names",
+      "topics": {
+        "llm": [
+          "语言模型/训练"
+        ]
+      }
+    },
+    "2612.38473": {
+      "authors": [
+        "Xin Li",
+        "Yunyang Li",
+        "Zhihong Jeff Xia"
+      ],
+      "day": "2026-12-24",
+      "primary": "interdisciplinary",
+      "published": "2026-12-22",
+      "scores": {
+        "interdisciplinary": 3
+      },
+      "survey": false,
+      "title": "Right Feature, Right Place: Residual-Driven Construction of Cauchy-Adaptive Physics-Informed Neural Networks",
+      "topics": {
+        "interdisciplinary": [
+          "科学计算/数字孪生"
+        ]
+      }
+    },
+    "2612.38480": {
+      "authors": [
+        "Kuan Xu",
+        "Ni Zhang",
+        "Zhiguang Cao"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 5
+      },
+      "survey": false,
+      "title": "SchedAgent: Towards Closing Long-Standing Open Instances in Job Shop Scheduling with LLM Agents",
+      "topics": {
+        "llm": [
+          "语言模型/训练",
+          "检索/智能体"
+        ]
+      }
+    },
+    "2612.38482": {
+      "authors": [
+        "Zheng Li",
+        "Jerry Cheng",
+        "Huanying Helen Gu"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 2
+      },
+      "survey": false,
+      "title": "ENIGMA: Equivalent but Non-Isomorphic Computational Graphs for Model Training Acceleration -- LLM-Guided Optimization of Step Time, Peak Memory, and Numerical Error",
+      "topics": {
+        "llm": [
+          "语言模型/训练"
+        ]
+      }
+    },
+    "2612.38485": {
+      "authors": [
+        "Soohyun Cha",
+        "Joonseok Oh",
+        "Jungwon Lee",
+        "Eunji Jeong",
+        "Jijoong Moon"
+      ],
+      "day": "2026-12-24",
+      "primary": "ai-infrastructure",
+      "published": "2026-12-23",
+      "scores": {
+        "ai-infrastructure": 3
+      },
+      "survey": false,
+      "title": "PASTree: Pairwise-Scored Tree-Based Speculative Decoding for Block-Parallel Drafters",
+      "topics": {
+        "ai-infrastructure": [
+          "推理/服务"
+        ]
+      }
+    },
+    "2612.38516": {
+      "authors": [
+        "Tingkai Mu",
+        "Lesen Zhao",
+        "Jun Xu"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 3
+      },
+      "survey": false,
+      "title": "BayesianRAG: Community-Grounded Belief Propagation for Adaptive Multi-Hop Retrieval-Augmented Generation",
+      "topics": {
+        "llm": [
+          "检索/智能体"
+        ]
+      }
+    },
+    "2612.38521": {
+      "authors": [
+        "Sicen Guo",
+        "Kuan-Hsun Chen",
+        "Ruiheng Wang",
+        "Jiahang Li",
+        "Yukki Hong",
+        "Xiaoyu Tang",
+        "Wei Ye",
+        "Hanli Wang",
+        "Rui Fan"
+      ],
+      "day": "2026-12-24",
+      "primary": "multimodal-vision",
+      "published": "2026-12-23",
+      "scores": {
+        "multimodal-vision": 1
+      },
+      "survey": false,
+      "title": "TailorSeg: Frequency, Scale, and Geometry Calibration for Open-Vocabulary Segmentation",
+      "topics": {
+        "multimodal-vision": [
+          "多模态模型"
+        ]
+      }
+    },
+    "2612.38526": {
+      "authors": [
+        "Haoting Zhang",
+        "Shekhar Jain"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 3
+      },
+      "survey": false,
+      "title": "BayesReAct: A Sequential Decision-Making Framework for LLM Agents",
+      "topics": {
+        "llm": [
+          "检索/智能体"
+        ]
+      }
+    },
+    "2612.38532": {
+      "authors": [
+        "Tianyi Li",
+        "Zhengyu Fang",
+        "Xiaoge Zhang",
+        "Kaiyu Tang",
+        "Huiyuan Chen",
+        "Yuzhong Chen",
+        "Zhimeng Jiang",
+        "Yuanxi Li",
+        "Jing Li"
+      ],
+      "day": "2026-12-24",
+      "primary": "multimodal-vision",
+      "published": "2026-12-23",
+      "scores": {
+        "multimodal-vision": 3
+      },
+      "survey": false,
+      "title": "PhyMem: Retrieved Predictive Memories for Physically Plausible Video Generation",
+      "topics": {
+        "multimodal-vision": [
+          "三维视觉/图像视频"
+        ]
+      }
+    },
+    "2612.38552": {
+      "authors": [
+        "Takumi Yamaguchi",
+        "Kazuki Takasan",
+        "Daisuke Hashimoto"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 3
+      },
+      "survey": false,
+      "title": "When Does Symbolic Structure Help Retrieval from Meeting Archives? Comparing Evidence Gathering and Precedent Search",
+      "topics": {
+        "llm": [
+          "语言模型/训练",
+          "检索/智能体"
+        ]
+      }
+    },
+    "2612.38559": {
+      "authors": [
+        "Rongjing Wang",
+        "Ji Song",
+        "Hao Chen",
+        "Yanghui Lin",
+        "Liang Zheng",
+        "Chong Zhao",
+        "Feiyang Tan"
+      ],
+      "day": "2026-12-24",
+      "primary": "embodied-ai",
+      "published": "2026-12-23",
+      "scores": {
+        "embodied-ai": 3
+      },
+      "survey": false,
+      "title": "ReTranDrive: A Reinforced Transition-Aware Framework for Vision-Language-Action Autonomous Driving",
+      "topics": {
+        "embodied-ai": [
+          "机器人操作/VLA"
+        ]
+      }
+    },
+    "2612.38570": {
+      "authors": [
+        "Tianyi Tang",
+        "Yuyang Li",
+        "Jie-Jing Shao",
+        "Haiyan Yin"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 1
+      },
+      "survey": false,
+      "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
+      "topics": {
+        "llm": [
+          "检索/智能体"
+        ]
+      }
+    },
+    "2612.38580": {
+      "authors": [
+        "Wuhao Wang",
+        "Aoxiang Liu",
+        "Zhiyong Chen"
+      ],
+      "day": "2026-12-24",
+      "primary": "embodied-ai",
+      "published": "2026-12-23",
+      "scores": {
+        "embodied-ai": 1
+      },
+      "survey": false,
+      "title": "Trust Region Q-Adjoint Matching on Product Manifolds for Genarative Reinforcement Learning",
+      "topics": {
+        "embodied-ai": [
+          "机器人操作/VLA"
+        ]
+      }
+    },
+    "2612.38588": {
+      "authors": [
+        "Xiaocong Zeng",
+        "Zehuan Huang",
+        "Yiran Qin",
+        "Yihang Jiao",
+        "Yuzhi Zhang",
+        "Guangcong Wang",
+        "Dongyang Kuang",
+        "Ruimao Zhang"
+      ],
+      "day": "2026-12-24",
+      "primary": "embodied-ai",
+      "published": "2026-12-23",
+      "scores": {
+        "embodied-ai": 1,
+        "interdisciplinary": 1,
+        "multimodal-vision": 1
+      },
+      "survey": false,
+      "title": "RISE: Reconstructing Interactive 3D Scene from a Single Image",
+      "topics": {
+        "embodied-ai": [
+          "具身智能/基础模型"
+        ],
+        "interdisciplinary": [
+          "科学计算/数字孪生"
+        ],
+        "multimodal-vision": [
+          "三维视觉/图像视频"
+        ]
+      }
+    },
+    "2612.38589": {
+      "authors": [
+        "Yiyang Zhao",
+        "Qingxuan Le",
+        "mingxi Zou",
+        "Lizhen Qu",
+        "Zenglin Xu"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 3
+      },
+      "survey": false,
+      "title": "Bottleneck Certificates: Counterfactual Distillation for Readiness-Aware Long-Horizon LLM Agents",
+      "topics": {
+        "llm": [
+          "检索/智能体"
+        ]
+      }
+    },
+    "2612.38590": {
+      "authors": [
+        "Haoting Zhang",
+        "Te Xu",
+        "Heng-Yu Lee",
+        "Jun Xiao",
+        "Niranjan Uma Naresh",
+        "Yunduan Lin"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 4
+      },
+      "survey": false,
+      "title": "Judge Before You Reuse: Experience Management with Decision Models for LLM Agents",
+      "topics": {
+        "llm": [
+          "语言模型/训练",
+          "检索/智能体"
+        ]
+      }
+    },
+    "2612.38594": {
+      "authors": [
+        "Sho Okazaki",
+        "Manu Sasidharan",
+        "Matthew Hamer",
+        "Carmine Galasso"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 1
+      },
+      "survey": false,
+      "title": "Agentic Interdependency Discovery with Bayesian Feedback for Railway Drainage Management",
+      "topics": {
+        "llm": [
+          "语言模型/训练"
+        ]
+      }
+    },
+    "2612.38596": {
+      "authors": [
+        "Zixing Wang",
+        "Zhuo Chen",
+        "Di Chai",
+        "Leye Wang"
+      ],
+      "day": "2026-12-24",
+      "primary": "ai-infrastructure",
+      "published": "2026-12-23",
+      "scores": {
+        "ai-infrastructure": 1
+      },
+      "survey": false,
+      "title": "KVQSA: Lightweight Query-Selective Attention Heads for Zero-Backbone-Training Local Long-Context LLM Acceleration",
+      "topics": {
+        "ai-infrastructure": [
+          "推理/服务"
+        ]
+      }
+    },
+    "2612.38631": {
+      "authors": [
+        "Jaeyoung Hong",
+        "Yun Young Choi",
+        "Joohwan Ko",
+        "Minseon Gwak"
+      ],
+      "day": "2026-12-24",
+      "primary": "multimodal-vision",
+      "published": "2026-12-23",
+      "scores": {
+        "multimodal-vision": 1
+      },
+      "survey": false,
+      "title": "ConvT3: Structured State Kernels for Convolutional State Space Models",
+      "topics": {
+        "multimodal-vision": [
+          "三维视觉/图像视频"
+        ]
+      }
+    },
+    "2612.38632": {
+      "authors": [
+        "Nikhil Keetha",
+        "Yuchen Zhang",
+        "Johannes Schönberger",
+        "Duncan Zauss",
+        "Manuel Lopez-Antequera",
+        "Mehar Khurana",
+        "Darshil Jariwala",
+        "Minsik Jeon",
+        "Saksham Sharma",
+        "Jay Karhade",
+        "Omar Alama",
+        "Lorenzo Bertoni",
+        "Linfei Pan",
+        "Kevin Sheridan",
+        "Khiem Vuong",
+        "Jensen Zhou",
+        "Christian Richardt",
+        "Peter Hedman",
+        "Samuel Rota Bulò",
+        "Shubham Tulsiani",
+        "Sebastian Scherer",
+        "Wenshan Wang",
+        "Deva Ramanan",
+        "Peter Kontschieder"
+      ],
+      "day": "2026-12-24",
+      "primary": "multimodal-vision",
+      "published": "2026-12-23",
+      "scores": {
+        "multimodal-vision": 1
+      },
+      "survey": false,
+      "title": "Memor: Scaling Flexible Memory Decoding for Spatial Intelligence",
+      "topics": {
+        "multimodal-vision": [
+          "三维视觉/图像视频"
+        ]
+      }
+    },
+    "2612.38635": {
+      "authors": [
+        "Junyi Shu",
+        "Chenrui Wang",
+        "Jiayuan Ma",
+        "Yuqi Lu",
+        "Yongheng Liu",
+        "Jing Li"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 3
+      },
+      "survey": false,
+      "title": "Safety Is Discernment, Not Refusal: Teaching Large Reasoning Models to Judge Before They Act",
+      "topics": {
+        "llm": [
+          "检索/智能体"
+        ]
+      }
+    },
+    "2612.38637": {
+      "authors": [
+        "Yongjoo Jang",
+        "Duhyeon Kim",
+        "Jaeha Kung"
+      ],
+      "day": "2026-12-24",
+      "primary": "ai-infrastructure",
+      "published": "2026-12-23",
+      "scores": {
+        "ai-infrastructure": 3
+      },
+      "survey": false,
+      "title": "Pushing the Capacity-Throughput Frontier of High-bandwidth Flash via Sparse Attention in LLM",
+      "topics": {
+        "ai-infrastructure": [
+          "推理/服务"
+        ]
+      }
+    },
+    "2612.38642": {
+      "authors": [
+        "Farizeh Aldabbas",
+        "Lorenz Sparrenberg",
+        "Hossam Elsafty",
+        "Rafet Sifa"
+      ],
+      "day": "2026-12-24",
+      "primary": "multimodal-vision",
+      "published": "2026-12-23",
+      "scores": {
+        "multimodal-vision": 1
+      },
+      "survey": false,
+      "title": "Auditing Attention-Level Oracles with Held-Out and Shuffled Targets",
+      "topics": {
+        "multimodal-vision": [
+          "多模态模型"
+        ]
+      }
+    },
+    "2612.38649": {
+      "authors": [
+        "Yuezhang Peng",
+        "Hao-Xiang Xu",
+        "Yuxin Liu",
+        "Yunchong Xiao",
+        "Jiajun He",
+        "Wupeng Wang",
+        "Peixin Chen",
+        "Zhifu Gao",
+        "Xie Chen",
+        "Xiangang Li"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 2
+      },
+      "survey": false,
+      "title": "Search-ASR: Training Speech Agents to Search for Entity-Aware Speech Recognition",
+      "topics": {
+        "llm": [
+          "语言模型/训练"
+        ]
+      }
+    },
+    "2612.38659": {
+      "authors": [
+        "Yi Zhong",
+        "Haotong Qin",
+        "Xindong Zhang",
+        "Lei Zhang",
+        "Guolei Sun"
+      ],
+      "day": "2026-12-24",
+      "primary": "multimodal-vision",
+      "published": "2026-12-23",
+      "scores": {
+        "multimodal-vision": 3
+      },
+      "survey": false,
+      "title": "TRPQuant: Token Rearrangement and Channel Pruning for Quantizing Large Vision-Language Models",
+      "topics": {
+        "multimodal-vision": [
+          "多模态模型"
+        ]
+      }
+    },
+    "2612.38661": {
+      "authors": [
+        "Hengyi Liu",
+        "Jiawei Gu",
+        "Linjie Li",
+        "Benlin Liu",
+        "Kangrui Wang",
+        "Yiming Liu",
+        "Xiang Fan",
+        "Manling Li",
+        "Ranjay Krishna"
+      ],
+      "day": "2026-12-24",
+      "primary": "multimodal-vision",
+      "published": "2026-12-23",
+      "scores": {
+        "multimodal-vision": 1
+      },
+      "survey": false,
+      "title": "What Makes a Good Harness for Robot-Use Agents?",
+      "topics": {
+        "multimodal-vision": [
+          "三维视觉/图像视频"
+        ]
+      }
+    },
+    "2612.38664": {
+      "authors": [
+        "Si Yong Lee",
+        "Ryangjin Lee",
+        "Yoon Seok Yang"
+      ],
+      "day": "2026-12-24",
+      "primary": "ai-infrastructure",
+      "published": "2026-12-23",
+      "scores": {
+        "ai-infrastructure": 1
+      },
+      "survey": false,
+      "title": "Pay at the Event: Event-Conditioned Recurrent State Tracking and Associative Recall",
+      "topics": {
+        "ai-infrastructure": [
+          "推理/服务"
+        ]
+      }
+    },
+    "2612.38679": {
+      "authors": [
+        "Weijun Dong",
+        "Carl Qi",
+        "Mingyuan Zhang",
+        "Manikantan Nambi",
+        "Lillian J. Ratliff",
+        "Jeroen Vanbaar",
+        "Dylan Randle",
+        "Jose Barreiros"
+      ],
+      "day": "2026-12-24",
+      "primary": "embodied-ai",
+      "published": "2026-12-23",
+      "scores": {
+        "embodied-ai": 1
+      },
+      "survey": false,
+      "title": "Agent-Guided Reinforcement Learning for Robot Policy Improvement",
+      "topics": {
+        "embodied-ai": [
+          "机器人操作/VLA"
+        ]
+      }
+    },
+    "2612.38683": {
+      "authors": [
+        "Hiroki Arashi",
+        "Shohei Hisada",
+        "Keisuke Orimo",
+        "Mitsuhisa Ota",
+        "Masahiro Kazama",
+        "Kenji Igarashi",
+        "Shoko Wakamiya",
+        "Keiko Kusaka",
+        "Yui Sakamoto",
+        "Takashi Okada",
+        "Eiji Aramaki"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 2
+      },
+      "survey": false,
+      "title": "LatentRisk-JA: A Psychiatrist-Reviewed Japanese Benchmark for Evaluating LLM Response Safety under Culturally Latent Mental Health Risk",
+      "topics": {
+        "llm": [
+          "语言模型/训练"
+        ]
+      }
+    },
+    "2612.38685": {
+      "authors": [
+        "Rui Yang",
+        "Peng Sun",
+        "Pei Liu",
+        "Lang Zhang",
+        "Mingyue Feng",
+        "Yaonong Wang",
+        "Jun Ma"
+      ],
+      "day": "2026-12-24",
+      "primary": "multimodal-vision",
+      "published": "2026-12-23",
+      "scores": {
+        "multimodal-vision": 1
+      },
+      "survey": false,
+      "title": "GoForward: Geometry- and Observation-Grounded Feed-Forward 4D Gaussian Reconstruction for Autonomous Driving",
+      "topics": {
+        "multimodal-vision": [
+          "三维视觉/图像视频"
+        ]
+      }
+    },
+    "2612.38688": {
+      "authors": [
+        "Rafael Miguel Andrade Costa",
+        "Isidora Paz Valenzuela Mella",
+        "Arnav Prithvi Chatterjee",
+        "Beatriz Leonor Figueiredo Matos",
+        "Jason Scott",
+        "Lukas Matthias Reinhardt",
+        "Mariana Isabel Cifuentes Robledo"
+      ],
+      "day": "2026-12-24",
+      "primary": "embodied-ai",
+      "published": "2026-12-23",
+      "scores": {
+        "embodied-ai": 4
+      },
+      "survey": false,
+      "title": "Predicting What Matters: Calibrated Action Risk for Accepting Latent Forecasts in Dynamic Robot Manipulation",
+      "topics": {
+        "embodied-ai": [
+          "机器人操作/VLA"
+        ]
+      }
+    },
+    "2612.38695": {
+      "authors": [
+        "Jinshan Liu",
+        "Zhuofan Xia",
+        "Chang Zou",
+        "Haoran Qin",
+        "Yipeng Sun",
+        "Simiu Gu",
+        "Zheng Li"
+      ],
+      "day": "2026-12-24",
+      "primary": "multimodal-vision",
+      "published": "2026-12-23",
+      "scores": {
+        "multimodal-vision": 1
+      },
+      "survey": false,
+      "title": "CacheFlow: Unifying Step Distillation and Feature Caching for Few-Step Generation",
+      "topics": {
+        "multimodal-vision": [
+          "三维视觉/图像视频"
+        ]
+      }
+    },
+    "2612.38698": {
+      "authors": [
+        "I-Lin Ho",
+        "Tsai-Kuo Tu",
+        "Yu-Hua Chiang",
+        "Chih-Hsien Chou"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 2
+      },
+      "survey": false,
+      "title": "Revision-Adaptive Patent Classification: Assigning Newly Introduced IPC Symbols without Task-Specific Retraining",
+      "topics": {
+        "llm": [
+          "语言模型/训练"
+        ]
+      }
+    },
+    "2612.38706": {
+      "authors": [
+        "Tuan Nguyen",
+        "The-Anh Ta",
+        "Long Tran-Thanh"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 1
+      },
+      "survey": false,
+      "title": "Coupled, Not Combined: Submodular Coupling of Helpfulness and Safety for Training-Free Alignment",
+      "topics": {
+        "llm": [
+          "检索/智能体"
+        ]
+      }
+    },
+    "2612.38709": {
+      "authors": [
+        "Junyu Shi",
+        "Yong Sun",
+        "Yuyang Xu",
+        "Zhiyuan Zhang",
+        "Qiang Nie"
+      ],
+      "day": "2026-12-24",
+      "primary": "embodied-ai",
+      "published": "2026-12-23",
+      "scores": {
+        "embodied-ai": 3
+      },
+      "survey": false,
+      "title": "ReTone: Adapting Joint Impedance Beneath Frozen Humanoid Motion Trackers",
+      "topics": {
+        "embodied-ai": [
+          "机器人操作/VLA"
+        ]
+      }
+    },
+    "2612.38728": {
+      "authors": [
+        "Konstantinos Chatzilygeroudis"
+      ],
+      "day": "2026-12-24",
+      "primary": "embodied-ai",
+      "published": "2026-12-23",
+      "scores": {
+        "embodied-ai": 2
+      },
+      "survey": false,
+      "title": "Analytical Differentiation of Rigid-Body Dynamics: A Tutorial with Articulus",
+      "topics": {
+        "embodied-ai": [
+          "机器人操作/VLA"
+        ]
+      }
+    },
+    "2612.38729": {
+      "authors": [
+        "Jinhu Fu",
+        "Jiachen Lei",
+        "Yan Bai",
+        "Fufangchen Zhao",
+        "Yihang Lou",
+        "Jiahong Wu",
+        "Xiangxiang Chu"
+      ],
+      "day": "2026-12-24",
+      "primary": "multimodal-vision",
+      "published": "2026-12-23",
+      "scores": {
+        "multimodal-vision": 1
+      },
+      "survey": false,
+      "title": "Event-ReHead: Event-Aware Head Retrieval and Memory-Augmented Streaming Video Understanding",
+      "topics": {
+        "multimodal-vision": [
+          "多模态模型"
+        ]
+      }
+    },
+    "2612.38754": {
+      "authors": [
+        "Devdutt Subhasish",
+        "Henrik Hose",
+        "Bernd Frauenknecht",
+        "Sebastian Trimpe"
+      ],
+      "day": "2026-12-24",
+      "primary": "interdisciplinary",
+      "published": "2026-12-23",
+      "scores": {
+        "interdisciplinary": 1
+      },
+      "survey": false,
+      "title": "Generalizable Racing at the Limit Directly from Hardware Interaction via Reinforcement Learning",
+      "topics": {
+        "interdisciplinary": [
+          "智能感知与仿真"
+        ]
+      }
+    },
+    "2612.38762": {
+      "authors": [
+        "Zihang Lin",
+        "Aditi Tiwari",
+        "Zhenhailong Wang",
+        "Heng Ji"
+      ],
+      "day": "2026-12-24",
+      "primary": "multimodal-vision",
+      "published": "2026-12-23",
+      "scores": {
+        "multimodal-vision": 1
+      },
+      "survey": false,
+      "title": "Active Spatial Reasoning Beyond Local Perception",
+      "topics": {
+        "multimodal-vision": [
+          "多模态模型"
+        ]
+      }
+    },
+    "2612.38774": {
+      "authors": [
+        "Zailin Ma",
+        "Quzhe Huang",
+        "Yujun Li",
+        "Yaodong Yang"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 5
+      },
+      "survey": false,
+      "title": "LevUCB: Data Selection with Sample-Level Semantic Exploration for Language Model Pretraining",
+      "topics": {
+        "llm": [
+          "语言模型/训练"
+        ]
+      }
+    },
+    "2612.38776": {
+      "authors": [
+        "Xinzhu Dong",
+        "Xin Zhou",
+        "Zhaoyang Shi",
+        "Siting Li",
+        "Wuxuan Gong",
+        "Miao Jin",
+        "Chen Wei",
+        "Xiaobo Liu",
+        "Pengbo Wang",
+        "Weiran Xu",
+        "Sheng Gao"
+      ],
+      "day": "2026-12-24",
+      "primary": "embodied-ai",
+      "published": "2026-12-23",
+      "scores": {
+        "embodied-ai": 4
+      },
+      "survey": false,
+      "title": "IFRoboEval: Compositional Evaluation of Fine-Grained Instruction Following in Robotic Manipulation",
+      "topics": {
+        "embodied-ai": [
+          "机器人操作/VLA"
+        ]
+      }
+    },
+    "2612.38783": {
+      "authors": [
+        "Yilian Liu",
+        "Jiaxi Li",
+        "Sicong Leng",
+        "Weiwen Xu",
+        "Guoshun Nan",
+        "Yujie Zhong",
+        "Qi She"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 1
+      },
+      "survey": false,
+      "title": "Select Before You Act: Pre-Commitment Guidance for Agentic On-Policy Distillation",
+      "topics": {
+        "llm": [
+          "检索/智能体"
+        ]
+      }
+    },
+    "2612.38784": {
+      "authors": [
+        "Yujie Lin",
+        "Min Zhang",
+        "Jinsong Su"
+      ],
+      "day": "2026-12-24",
+      "primary": "multimodal-vision",
+      "published": "2026-12-23",
+      "scores": {
+        "multimodal-vision": 3
+      },
+      "survey": false,
+      "title": "Steering Biased Neurons in Vision-Language Models across Multiple Tasks",
+      "topics": {
+        "multimodal-vision": [
+          "多模态模型"
+        ]
+      }
+    },
+    "2612.38785": {
+      "authors": [
+        "Ziyad Fahoum",
+        "Ameen Ali",
+        "Lior Wolf",
+        "Mahmood Sharif"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 1
+      },
+      "survey": false,
+      "title": "Pruning Awakens the Jailbreak: Training-Free Pruning-Activated Backdoors in Safety-Aligned Language Models",
+      "topics": {
+        "llm": [
+          "语言模型/训练"
+        ]
+      }
+    },
+    "2612.38796": {
+      "authors": [
+        "Wei Song",
+        "Hongzhe Zhang",
+        "Yanming Zhu",
+        "Hui Tian",
+        "Jie Hao",
+        "Yuxin Cao"
+      ],
+      "day": "2026-12-24",
+      "primary": "ai-infrastructure",
+      "published": "2026-12-23",
+      "scores": {
+        "ai-infrastructure": 3
+      },
+      "survey": false,
+      "title": "Locating the Errors That Matter in a Quantized KV Cache",
+      "topics": {
+        "ai-infrastructure": [
+          "推理/服务"
+        ]
+      }
+    },
+    "2612.38798": {
+      "authors": [
+        "BHVSP Subrahmanyam",
+        "Saiankit Shankar",
+        "Neeraj Choudhary"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 3
+      },
+      "survey": false,
+      "title": "Interrogate, Then Read: Selective Observation Access for LLM Agents",
+      "topics": {
+        "llm": [
+          "检索/智能体"
+        ]
+      }
+    },
+    "2612.38804": {
+      "authors": [
+        "Sriram Sundararajan",
+        "Anuj Nitin Bharambe",
+        "Sreerama Vyshnavi",
+        "Chakkarapani Vijayakumar"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 4
+      },
+      "survey": false,
+      "title": "Agentic Sentinel: A Digital Immunity Framework for Detecting and Correcting Intent Drift in LLM Agents",
+      "topics": {
+        "llm": [
+          "语言模型/训练",
+          "检索/智能体"
+        ]
+      }
+    },
+    "2612.38820": {
+      "authors": [
+        "Niraj Pudasaini",
+        "Nikolaus Correll"
+      ],
+      "day": "2026-12-24",
+      "primary": "embodied-ai",
+      "published": "2026-12-23",
+      "scores": {
+        "embodied-ai": 1
+      },
+      "survey": false,
+      "title": "Fine-Tuning World Models Without Losing Their Sense of External Forces",
+      "topics": {
+        "embodied-ai": [
+          "机器人操作/VLA"
+        ]
+      }
+    },
+    "2612.38821": {
+      "authors": [
+        "Linyi Li",
+        "Zhenyuan Chen",
+        "Zitang Wang",
+        "Ming-Ming Cheng",
+        "Xiang Li"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 2
+      },
+      "survey": false,
+      "title": "Raster-200k: Exposing and Bridging the Modality Gap in Visually-Rendered Question Answering",
+      "topics": {
+        "llm": [
+          "语言模型/训练"
+        ]
+      }
+    },
+    "2612.38824": {
+      "authors": [
+        "Tianning Xiao",
+        "Zhiyi Li",
+        "Sihan Hu",
+        "Ruisi Wang",
+        "Youjin Deng",
+        "Kun Chen"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 2
+      },
+      "survey": false,
+      "title": "OpenProblemBench: Counterexample Benchmarking LLMs on Constructing Refutations for Frontier Mathematical Conjectures",
+      "topics": {
+        "llm": [
+          "语言模型/训练"
+        ]
+      }
+    },
+    "2612.38838": {
+      "authors": [
+        "Rania Benaissa",
+        "Antonyo Musabini",
+        "Rachid Benmokhtar",
+        "Philippe Xu",
+        "Xavier Perrotton"
+      ],
+      "day": "2026-12-24",
+      "primary": "multimodal-vision",
+      "published": "2026-12-23",
+      "scores": {
+        "multimodal-vision": 1
+      },
+      "survey": false,
+      "title": "DG-BevGAN: Domain-Generalized BEV Image Synthesis via Multi-Task Adversarial Learning",
+      "topics": {
+        "multimodal-vision": [
+          "三维视觉/图像视频"
+        ]
+      }
+    },
+    "2612.38857": {
+      "authors": [
+        "Pablo Seijo García",
+        "Lorenzo Vaquero",
+        "Berkant Aksoy",
+        "Xosé M. Pardo",
+        "Antonio Rodríguez-Sánchez"
+      ],
+      "day": "2026-12-24",
+      "primary": "interdisciplinary",
+      "published": "2026-12-23",
+      "scores": {
+        "interdisciplinary": 1
+      },
+      "survey": false,
+      "title": "EvQuorum: Turning Detector Disagreement into Evidence for Event-Based Temporal Action Detection",
+      "topics": {
+        "interdisciplinary": [
+          "智能感知与仿真"
+        ]
+      }
+    },
+    "2612.38887": {
+      "authors": [
+        "Jaehyeok Oh",
+        "Yongmyeong Kwon",
+        "Joonhee Ryoo",
+        "Minho Hwang"
+      ],
+      "day": "2026-12-24",
+      "primary": "interdisciplinary",
+      "published": "2026-12-23",
+      "scores": {
+        "interdisciplinary": 3
+      },
+      "survey": false,
+      "title": "LATCH: Sim-to-Real Visual-Force Learning to Assemble a Terminal into a Connector Housing with Recovery",
+      "topics": {
+        "interdisciplinary": [
+          "智能感知与仿真"
+        ]
+      }
+    },
+    "2612.38897": {
+      "authors": [
+        "Yin Xie",
+        "Yunyao Yan",
+        "Weisong Liu",
+        "Feilong Tang",
+        "Zijun Li",
+        "Kaicheng Yang",
+        "Yize Liu",
+        "Weiyang Jin",
+        "Xinjie Zhang",
+        "Xiaoyi Zhang",
+        "Xiangru Chen",
+        "Yifei Shen",
+        "Han Wang",
+        "Senqiao Yang",
+        "Ming Hu",
+        "Xiang An",
+        "Manyuan Zhang",
+        "Liangchen Liu",
+        "Ruqi Huang",
+        "Zheyu Yang",
+        "Zhangquan Chen",
+        "Yuwei Niu",
+        "Bin Qin",
+        "Zimin Ran",
+        "Sihan Xu",
+        "Zerui Chen",
+        "Xiuwei Zhao",
+        "Changrui Chen",
+        "Dehua Song",
+        "Keming Wu",
+        "De Song",
+        "Mengdi Xu",
+        "Zongyuan Ge",
+        "Ziwei Liu",
+        "Ziyong Feng",
+        "Jiankang Deng"
+      ],
+      "day": "2026-12-24",
+      "primary": "embodied-ai",
+      "published": "2026-12-23",
+      "scores": {
+        "embodied-ai": 1,
+        "multimodal-vision": 1
+      },
+      "survey": false,
+      "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+      "topics": {
+        "embodied-ai": [
+          "具身智能/基础模型"
+        ],
+        "multimodal-vision": [
+          "三维视觉/图像视频"
+        ]
+      }
+    },
+    "2612.38902": {
+      "authors": [
+        "Monica Spisar"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 1
+      },
+      "survey": false,
+      "title": "Which Clauses Reduce Cheating? Decomposing an Anti-Scheming Specification on Impossible Coding Tasks",
+      "topics": {
+        "llm": [
+          "检索/智能体"
+        ]
+      }
+    },
+    "2612.38927": {
+      "authors": [
+        "Euijun Chung",
+        "Jae Hyung Ju",
+        "Junhyeok Park",
+        "Moinuddin Qureshi",
+        "Hyesoon Kim"
+      ],
+      "day": "2026-12-24",
+      "primary": "ai-infrastructure",
+      "published": "2026-12-23",
+      "scores": {
+        "ai-infrastructure": 4
+      },
+      "survey": false,
+      "title": "Understanding and Preventing KV Capacity Driven Metastability in Agentic LLM Serving",
+      "topics": {
+        "ai-infrastructure": [
+          "推理/服务"
+        ]
+      }
+    },
+    "2612.38937": {
+      "authors": [
+        "Yael Baron",
+        "Eran Shachar",
+        "Shai Rozenberg",
+        "Ran Zilberstein",
+        "Yonatan Geifman"
+      ],
+      "day": "2026-12-24",
+      "primary": "ai-infrastructure",
+      "published": "2026-12-23",
+      "scores": {
+        "ai-infrastructure": 3,
+        "llm": 2
+      },
+      "survey": false,
+      "title": "Beyond Fixed Budgets: Efficient KV Cache Eviction via Adaptive Top-p (ATP)",
+      "topics": {
+        "ai-infrastructure": [
+          "推理/服务"
+        ],
+        "llm": [
+          "语言模型/训练"
+        ]
+      }
+    },
+    "2612.38943": {
+      "authors": [
+        "Pierre Orhan",
+        "Laurent Bonnasse-Gahot",
+        "Lina Jeantin",
+        "Alexis Thual",
+        "Bertrand Thirion",
+        "Laurent Cohen",
+        "Lionel Naccache",
+        "Stanislas Dehaene"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 6
+      },
+      "survey": false,
+      "title": "Assessing consciousness during text processing: Neural correlates of the J-space in large language models",
+      "topics": {
+        "llm": [
+          "语言模型/训练"
+        ]
+      }
+    },
+    "2612.38955": {
+      "authors": [
+        "Andrew Brown",
+        "Christopher Baker",
+        "Karen Rafferty",
+        "Barry Devereux"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 1
+      },
+      "survey": false,
+      "title": "DocLayout-MM-RAG Bench: A Provenance-Linked Benchmark for Document-Structure Representation, Supporting-Evidence Retrieval, and Answer Generation",
+      "topics": {
+        "llm": [
+          "检索/智能体"
+        ]
+      }
+    },
+    "2612.38979": {
+      "authors": [
+        "Tushar Abhishek",
+        "Anant Khandelwal",
+        "Manish Gupta"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 3
+      },
+      "survey": false,
+      "title": "From Linear Sequences to Conceptual Graphs: Structural Topology of Chain-of-Thought Reasoning in Large Reasoning Models",
+      "topics": {
+        "llm": [
+          "检索/智能体"
+        ]
+      }
+    },
+    "2612.38997": {
+      "authors": [
+        "Jinyoung Park",
+        "Dohwan Ko",
+        "Jaewon Cho",
+        "Injae Kim",
+        "Seoung Choi",
+        "Joo-Kyung Kim",
+        "Hyunwoo J. Kim"
+      ],
+      "day": "2026-12-24",
+      "primary": "multimodal-vision",
+      "published": "2026-12-23",
+      "scores": {
+        "multimodal-vision": 1
+      },
+      "survey": false,
+      "title": "When Tools Drift: Learning Self-Recovery in Multimodal Agents",
+      "topics": {
+        "multimodal-vision": [
+          "多模态模型"
+        ]
+      }
+    },
+    "2612.39009": {
+      "authors": [
+        "Ehsan Rassekh"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 2
+      },
+      "survey": false,
+      "title": "Answer Graders in LLM Math Reasoning Repositories",
+      "topics": {
+        "llm": [
+          "语言模型/训练"
+        ]
+      }
+    },
+    "2612.39015": {
+      "authors": [
+        "Marcel König",
+        "Franziska S. -C. Lissel",
+        "Kristian Kersting",
+        "Michael A. Kraus",
+        "Dominik L. Michels"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 6
+      },
+      "survey": false,
+      "title": "Fusion of Molecular Experts: Large Language Models for Multi-Objective Photoswitch Design",
+      "topics": {
+        "llm": [
+          "语言模型/训练"
+        ]
+      }
+    },
+    "2612.39026": {
+      "authors": [
+        "Hanxiao Sun",
+        "Mingxin Yang",
+        "Zebin He",
+        "Xintong Han",
+        "Chunchao Guo",
+        "Wenhan Luo"
+      ],
+      "day": "2026-12-24",
+      "primary": "multimodal-vision",
+      "published": "2026-12-23",
+      "scores": {
+        "multimodal-vision": 1
+      },
+      "survey": false,
+      "title": "TES-Attn: Sparse Attention via Spatial Tessellation and Moment Matching",
+      "topics": {
+        "multimodal-vision": [
+          "三维视觉/图像视频"
+        ]
+      }
+    },
+    "2612.39037": {
+      "authors": [
+        "Jiaji Rao",
+        "Shengbang Liu",
+        "Yixian Zhang",
+        "Xinyu Shi",
+        "Chang Ge",
+        "Yuyang Yan",
+        "Yufan Chen",
+        "Zhilong Wan",
+        "Wenbo Li",
+        "Wenhao Tang",
+        "Yang Zhao",
+        "Gongyue Teng",
+        "Feng Gao",
+        "Ziyu Xiong",
+        "Guanghui Ren",
+        "Maoqing Yao",
+        "Yu Wang",
+        "Wenbo Ding",
+        "Chao Yu"
+      ],
+      "day": "2026-12-24",
+      "primary": "embodied-ai",
+      "published": "2026-12-23",
+      "scores": {
+        "embodied-ai": 1
+      },
+      "survey": false,
+      "title": "Selection, Not Compression: Adaptive Context Management for Embodied Agents in Long-Horizon Manipulation",
+      "topics": {
+        "embodied-ai": [
+          "机器人操作/VLA"
+        ]
+      }
+    },
+    "2612.39045": {
+      "authors": [
+        "Vlad-Cristian Miclea",
+        "Anca Chetan",
+        "Paul Pop",
+        "Patric Fulop",
+        "Sergiu Nedevschi"
+      ],
+      "day": "2026-12-24",
+      "primary": "multimodal-vision",
+      "published": "2026-12-23",
+      "scores": {
+        "multimodal-vision": 1
+      },
+      "survey": false,
+      "title": "Difficulty Is Not Capability: A Systematic Study of Specialist-VLM Fusion under Accuracy-Cost Constraints",
+      "topics": {
+        "multimodal-vision": [
+          "多模态模型"
+        ]
+      }
+    },
+    "2612.39048": {
+      "authors": [
+        "Qiulin Ding",
+        "Yue Jin",
+        "Aoming Liang",
+        "Wenkang Ji",
+        "Dashuai Chen",
+        "Qi Liu",
+        "Wentao Song",
+        "Cuibo Yang",
+        "Zhaoye Chen",
+        "Hao Chen",
+        "Weicheng Cui"
+      ],
+      "day": "2026-12-24",
+      "primary": "embodied-ai",
+      "published": "2026-12-23",
+      "scores": {
+        "embodied-ai": 1
+      },
+      "survey": false,
+      "title": "MARLIN-VLA: Motion-Aware Representation Learning with Intermediate-Layer Networks for Disturbed Docking",
+      "topics": {
+        "embodied-ai": [
+          "机器人操作/VLA"
+        ]
+      }
+    },
+    "2612.39062": {
+      "authors": [
+        "Abhishek Mishra"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 2
+      },
+      "survey": false,
+      "title": "Resource Cloaking: Injecting Content to Trigger Safeguards and Deny Agentic Auditing",
+      "topics": {
+        "llm": [
+          "语言模型/训练"
+        ]
+      }
+    },
+    "2612.39070": {
+      "authors": [
+        "Abhishek Mishra"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 1
+      },
+      "survey": false,
+      "title": "Phantom Abliteration Transfer: Harmless Text from Uncensored Models Removes Refusal in Other Models",
+      "topics": {
+        "llm": [
+          "检索/智能体"
+        ]
+      }
+    },
+    "2612.39079": {
+      "authors": [
+        "Tendai Mukande",
+        "Blessed Ziyambe",
+        "Ruvimbo Maud Munetsi",
+        "Noel O'Connor"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 1
+      },
+      "survey": false,
+      "title": "Causal Hypergraph Memory for Self-Evolving Multimodal Multilingual Agentic RAG",
+      "topics": {
+        "llm": [
+          "检索/智能体"
+        ]
+      }
+    },
+    "2612.39083": {
+      "authors": [
+        "Susana Nunes",
+        "Catia Pesquita"
+      ],
+      "day": "2026-12-24",
+      "primary": "interdisciplinary",
+      "published": "2026-12-23",
+      "scores": {
+        "interdisciplinary": 3
+      },
+      "survey": false,
+      "title": "Explainable AI for Scientific Discovery",
+      "topics": {
+        "interdisciplinary": [
+          "科学计算/数字孪生"
+        ]
+      }
+    },
+    "2612.39085": {
+      "authors": [
+        "Igor Santos-Grueiro"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 1
+      },
+      "survey": false,
+      "title": "Some Things Are Best Left Remembered: The Privacy Cost of Forgetting in AI Agents",
+      "topics": {
+        "llm": [
+          "检索/智能体"
+        ]
+      }
+    },
+    "2612.39087": {
+      "authors": [
+        "Kai Syun Hou",
+        "James Kwok"
+      ],
+      "day": "2026-12-24",
+      "primary": "ai-infrastructure",
+      "published": "2026-12-23",
+      "scores": {
+        "ai-infrastructure": 3
+      },
+      "survey": false,
+      "title": "Reusing Parallel Drafters Across Models and Tokenizers for Speculative Decoding",
+      "topics": {
+        "ai-infrastructure": [
+          "推理/服务"
+        ]
+      }
+    },
+    "2612.39128": {
+      "authors": [
+        "Weikai Xu",
+        "Meng Li",
+        "Yuan Xie"
+      ],
+      "day": "2026-12-24",
+      "primary": "ai-infrastructure",
+      "published": "2026-12-23",
+      "scores": {
+        "ai-infrastructure": 2
+      },
+      "survey": false,
+      "title": "HBFound: Rebuilding the Foundations of HBF for Next-Generation AI Infrastructure",
+      "topics": {
+        "ai-infrastructure": [
+          "推理/服务"
+        ]
+      }
+    },
+    "2612.39146": {
+      "authors": [
+        "Irfan Tito Kurniawan",
+        "Guanda Li",
+        "Wei Zhu",
+        "Mitsuhiro Hayashibe"
+      ],
+      "day": "2026-12-24",
+      "primary": "embodied-ai",
+      "published": "2026-12-23",
+      "scores": {
+        "embodied-ai": 3
+      },
+      "survey": false,
+      "title": "Learning Multi-Style and Terrain-Aware Humanoid Locomotion via Adaptive Imitated Motion Primitives",
+      "topics": {
+        "embodied-ai": [
+          "机器人操作/VLA"
+        ]
+      }
+    },
+    "2612.39159": {
+      "authors": [
+        "Zeru Zhao",
+        "Junhao Li",
+        "Yujun Liang",
+        "Yuzhi Jiang",
+        "Aoyang Li",
+        "Han Ding",
+        "Lijun Zhu"
+      ],
+      "day": "2026-12-24",
+      "primary": "embodied-ai",
+      "published": "2026-12-23",
+      "scores": {
+        "embodied-ai": 3,
+        "interdisciplinary": 1
+      },
+      "survey": false,
+      "title": "LatentBFM: A Latent-Predictive Behavioral Foundation Model for Zero-Shot Humanoid Whole-Body Control",
+      "topics": {
+        "embodied-ai": [
+          "机器人操作/VLA"
+        ],
+        "interdisciplinary": [
+          "智能感知与仿真"
+        ]
+      }
+    },
+    "2612.39166": {
+      "authors": [
+        "Junlin He",
+        "Zikang Wang",
+        "Delin Zhao",
+        "Zhengrong Yue",
+        "Shaobin Zhuang",
+        "Xiaoyu Chen",
+        "Yali Wang"
+      ],
+      "day": "2026-12-24",
+      "primary": "embodied-ai",
+      "published": "2026-12-23",
+      "scores": {
+        "embodied-ai": 1
+      },
+      "survey": false,
+      "title": "Re3D: Towards Agentic Spatial Reasoning via Recursive 3D-Guided Evolution from Videos",
+      "topics": {
+        "embodied-ai": [
+          "具身智能/基础模型"
+        ]
+      }
+    },
+    "2612.39169": {
+      "authors": [
+        "Shijie Lian",
+        "Dongnan Gui",
+        "Bin Yu",
+        "Zhaolong Shen",
+        "Xiaopeng Lin",
+        "Zheng Chang",
+        "Jiazhen He",
+        "Changti Wu",
+        "Yao Zhang",
+        "Haishan Liu",
+        "Kai Hu",
+        "Yichao Du",
+        "Mao Zhang",
+        "Zhirui Zhang",
+        "Laurence Tianruo Yang",
+        "Jingdong Wang",
+        "Kai Chen"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "ai-infrastructure": 1,
+        "embodied-ai": 1,
+        "llm": 6
+      },
+      "survey": false,
+      "title": "MARPLE: Large Language Models Are Scalable Robot Policy Learners",
+      "topics": {
+        "ai-infrastructure": [
+          "推理/服务"
+        ],
+        "embodied-ai": [
+          "机器人操作/VLA"
+        ],
+        "llm": [
+          "语言模型/训练"
+        ]
+      }
+    },
+    "2612.39186": {
+      "authors": [
+        "Runhao Zhao",
+        "Weixin Zeng",
+        "Ziqian Wang",
+        "Wentao Zhang",
+        "Chong Chen",
+        "Jiuyang Tang",
+        "Yawen Li",
+        "Xiang Zhao",
+        "Zhenghua Chen"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 1
+      },
+      "survey": false,
+      "title": "Taming the Wild Evolution: Aligning Multi-Modal Temporal Knowledge Graphs",
+      "topics": {
+        "llm": [
+          "语言模型/训练"
+        ]
+      }
+    },
+    "2612.39187": {
+      "authors": [
+        "Katharina Sommer",
+        "Fabian Karl",
+        "Florian Matthes"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 2
+      },
+      "survey": false,
+      "title": "How Many Lives Does Your Cat Have? On the Objective Evaluation of Cross-Lingual Knowledge Collapse in LLMs",
+      "topics": {
+        "llm": [
+          "语言模型/训练"
+        ]
+      }
+    },
+    "2612.39190": {
+      "authors": [
+        "Qihang Zhou",
+        "Chuming Lin",
+        "Bin-Bin Gao",
+        "Feifan Xu",
+        "Xu Chen",
+        "Junwei Zhu",
+        "Chengjie Wang"
+      ],
+      "day": "2026-12-24",
+      "primary": "multimodal-vision",
+      "published": "2026-12-23",
+      "scores": {
+        "multimodal-vision": 3
+      },
+      "survey": false,
+      "title": "CineRef: Cinematic Reference-Guided Video Generation",
+      "topics": {
+        "multimodal-vision": [
+          "三维视觉/图像视频"
+        ]
+      }
+    },
+    "2612.39196": {
+      "authors": [
+        "Alper Bahcekapili",
+        "Emre Akbas"
+      ],
+      "day": "2026-12-24",
+      "primary": "multimodal-vision",
+      "published": "2026-12-23",
+      "scores": {
+        "multimodal-vision": 1
+      },
+      "survey": false,
+      "title": "ConWise-FT: Fine-Tuning and Blending the Image Projector for Few-Shot Biomedical VLM Adaptation",
+      "topics": {
+        "multimodal-vision": [
+          "多模态模型"
+        ]
+      }
+    },
+    "2612.39210": {
+      "authors": [
+        "Kamal Sai Malla",
+        "Pradhuman Singh",
+        "Madhuri Nissankararao",
+        "Swarnima",
+        "Debayan Das"
+      ],
+      "day": "2026-12-24",
+      "primary": "chips-hardware",
+      "published": "2026-12-23",
+      "scores": {
+        "chips-hardware": 1
+      },
+      "survey": false,
+      "title": "CRAMER: Low-power CNN-based Hardware Design for Real-time EMG-based Hand Gesture Recognition",
+      "topics": {
+        "chips-hardware": [
+          "芯片架构/数字电路"
+        ]
+      }
+    },
+    "2612.39217": {
+      "authors": [
+        "Withanage Bhagya Madushani Perera",
+        "Smitha Devidas Kumar"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 1
+      },
+      "survey": false,
+      "title": "BioBot: An AI-Powered, Retrieval-Augmented Question-Answering System for Evidence-Grounded Biomedical Learning",
+      "topics": {
+        "llm": [
+          "检索/智能体"
+        ]
+      }
+    },
+    "2612.39232": {
+      "authors": [
+        "Qi Shao",
+        "Guangyan Chen",
+        "Pengyu Shen",
+        "Zichen Zhou",
+        "Xiaofan Li",
+        "Mingyu Zhang",
+        "Yi Yang",
+        "Yufeng Yue"
+      ],
+      "day": "2026-12-24",
+      "primary": "embodied-ai",
+      "published": "2026-12-23",
+      "scores": {
+        "embodied-ai": 4
+      },
+      "survey": false,
+      "title": "Learning to Dynamically Ground Human Demonstrations for In-Context Robot Learning",
+      "topics": {
+        "embodied-ai": [
+          "机器人操作/VLA"
+        ]
+      }
+    },
+    "2612.39241": {
+      "authors": [
+        "Debangshu Banerjee",
+        "Hrishi Sunder",
+        "Changming Xu",
+        "Gagandeep Singh"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 4
+      },
+      "survey": false,
+      "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+      "topics": {
+        "llm": [
+          "语言模型/训练",
+          "检索/智能体"
+        ]
+      }
+    },
+    "2612.39252": {
+      "authors": [
+        "Qingyu Fan",
+        "Yong Wang",
+        "Lei Zhou",
+        "Jinkun Hao",
+        "Tianyu Wang",
+        "Yanhong Zeng",
+        "Kecheng Zheng",
+        "Xing Zhu",
+        "Yujun Shen",
+        "Zuxuan Wu"
+      ],
+      "day": "2026-12-24",
+      "primary": "embodied-ai",
+      "published": "2026-12-23",
+      "scores": {
+        "embodied-ai": 3
+      },
+      "survey": false,
+      "title": "Ego2Dex: Learning Dexterous Manipulation through Shared Human-Robot Hand Latents",
+      "topics": {
+        "embodied-ai": [
+          "机器人操作/VLA"
+        ]
+      }
+    },
+    "2612.39262": {
+      "authors": [
+        "Guoying Sun",
+        "Weiyu Guo",
+        "Tong Shao",
+        "Haijin Zeng",
+        "Jie Liu",
+        "Yandong Guo",
+        "Jingyong Su"
+      ],
+      "day": "2026-12-24",
+      "primary": "multimodal-vision",
+      "published": "2026-12-23",
+      "scores": {
+        "multimodal-vision": 1
+      },
+      "survey": false,
+      "title": "NIFS: Neuro-Inspired Interpretable Image-to-fMRI Synthesis via Semantic Probes",
+      "topics": {
+        "multimodal-vision": [
+          "多模态模型"
+        ]
+      }
+    },
+    "2612.39268": {
+      "authors": [
+        "Haiyun Yao",
+        "Tingting Yu",
+        "Rui Chen",
+        "Hang Zhang",
+        "Tao Luo",
+        "Changqing Zhang",
+        "Zongbo Han"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 2
+      },
+      "survey": false,
+      "title": "Evolvable Out-Of-Distribution Detection",
+      "topics": {
+        "llm": [
+          "语言模型/训练"
+        ]
+      }
+    },
+    "2612.39317": {
+      "authors": [
+        "Xiangyu Li",
+        "Shuping Li",
+        "Xuan Yao",
+        "Xiaoni Wang",
+        "Yuxuan Tan",
+        "Yi Zhou",
+        "Xiaoluan Liu",
+        "Kelvin J. L. Koa",
+        "Fengbin Zhu",
+        "Ke-Wei Huang"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-22",
+      "scores": {
+        "llm": 2
+      },
+      "survey": false,
+      "title": "DeepCreditBench: A Benchmark for Corporate Credit Risk Assessment",
+      "topics": {
+        "llm": [
+          "语言模型/训练"
+        ]
+      }
+    },
+    "2612.39325": {
+      "authors": [
+        "Kashyap Manjusha",
+        "Murali Emani"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "ai-infrastructure": 1,
+        "chips-hardware": 1,
+        "llm": 1
+      },
+      "survey": false,
+      "title": "Making Heterogeneity Count: Agentic Design-Space Exploration for AI and HPC Systems",
+      "topics": {
+        "ai-infrastructure": [
+          "推理/服务"
+        ],
+        "chips-hardware": [
+          "芯片架构/数字电路"
+        ],
+        "llm": [
+          "检索/智能体"
+        ]
+      }
+    },
+    "2612.39328": {
+      "authors": [
+        "Kunyi Tang",
+        "Shupei Gong",
+        "Haojie Zhang",
+        "Jing Wang",
+        "Shuailong Mou",
+        "Jun Wu",
+        "Qiuguo Zhu"
+      ],
+      "day": "2026-12-24",
+      "primary": "embodied-ai",
+      "published": "2026-12-23",
+      "scores": {
+        "embodied-ai": 3
+      },
+      "survey": false,
+      "title": "Beyond Representation Collapse: How Action Learning Reshapes JEPA Features for Robot Manipulation",
+      "topics": {
+        "embodied-ai": [
+          "机器人操作/VLA"
+        ]
+      }
+    },
+    "2612.39343": {
+      "authors": [
+        "YongShun Wang",
+        "Yong Ma"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "ai-infrastructure": 1,
+        "llm": 1
+      },
+      "survey": false,
+      "title": "FlashAdapter-KV: Post-Training Cross-Layer Latent Indexing for SSD-Based Sparse Attention Serving",
+      "topics": {
+        "ai-infrastructure": [
+          "推理/服务"
+        ],
+        "llm": [
+          "检索/智能体"
+        ]
+      }
+    },
+    "2612.39352": {
+      "authors": [
+        "Aravind S",
+        "Harsh Kasyap"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 2
+      },
+      "survey": false,
+      "title": "BabelTox: A Multilingual Benchmark of Tool-Poisoning Defenses and Where They Fail",
+      "topics": {
+        "llm": [
+          "语言模型/训练",
+          "检索/智能体"
+        ]
+      }
+    },
+    "2612.39360": {
+      "authors": [
+        "Phurinat Polasa",
+        "Thanapon Thanadunpremdet",
+        "Pattarapol Vanitchayakitpaiboon",
+        "Phatthanasak Kraiduang",
+        "Kritpawit Soongswang",
+        "Narabodee Rodjananant",
+        "Phasin Petluechai",
+        "Saksorn Ruangtanusak"
+      ],
+      "day": "2026-12-24",
+      "primary": "multimodal-vision",
+      "published": "2026-12-23",
+      "scores": {
+        "multimodal-vision": 1
+      },
+      "survey": false,
+      "title": "Inthanon OCR: Thai Document and Handwriting Recognition with a 0.85B-Parameter Model",
+      "topics": {
+        "multimodal-vision": [
+          "多模态模型"
+        ]
+      }
+    },
+    "2612.39379": {
+      "authors": [
+        "Yaoxin Wu",
+        "Yue Yu",
+        "Hexiang Li",
+        "Jie Gao",
+        "Yingqian Zhang",
+        "Zhiyuan Liu"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 3
+      },
+      "survey": false,
+      "title": "Coordinating Domain-Specialized LLM Agents for Multi-City Travel Planning",
+      "topics": {
+        "llm": [
+          "检索/智能体"
+        ]
+      }
+    },
+    "2612.39410": {
+      "authors": [
+        "Pranav Vinodh"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 3
+      },
+      "survey": false,
+      "title": "E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation",
+      "topics": {
+        "llm": [
+          "检索/智能体"
+        ]
+      }
+    },
+    "2612.39417": {
+      "authors": [
+        "Zihao Guo",
+        "Yiding Shi",
+        "Xia Jiang",
+        "Yaoxin Wu",
+        "Jie Gao",
+        "Andrea Araldo",
+        "Awais Hussain Sani",
+        "Nassima Ould-Ouali",
+        "Mounîm El-Yacoubi"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 3
+      },
+      "survey": false,
+      "title": "Co-Evolving Large Language Model with Vehicle Routing Solver: An LLM-Evolved Hybrid Genetic Search",
+      "topics": {
+        "llm": [
+          "语言模型/训练"
+        ]
+      }
+    },
+    "2612.39449": {
+      "authors": [
+        "Xiyao Wang",
+        "Peijiang Yuan",
+        "Haoran Wang",
+        "Feng Su"
+      ],
+      "day": "2026-12-24",
+      "primary": "multimodal-vision",
+      "published": "2026-12-23",
+      "scores": {
+        "multimodal-vision": 3
+      },
+      "survey": false,
+      "title": "BatonKV: Full-FOV Visual KV Group Selection for Unseen Multi-Turn Queries in Vision-Language Models",
+      "topics": {
+        "multimodal-vision": [
+          "多模态模型"
+        ]
+      }
+    },
+    "2612.39462": {
+      "authors": [
+        "Rania Benaissa",
+        "Antonyo Musabini",
+        "Rachid Benmokhtar",
+        "Manikandan Bakthavatchalam",
+        "Xavier Perrotton"
+      ],
+      "day": "2026-12-24",
+      "primary": "multimodal-vision",
+      "published": "2026-12-23",
+      "scores": {
+        "multimodal-vision": 1
+      },
+      "survey": false,
+      "title": "BevGAN: Generative Fisheye Cross-View Transformers",
+      "topics": {
+        "multimodal-vision": [
+          "三维视觉/图像视频"
+        ]
+      }
+    },
+    "2612.39464": {
+      "authors": [
+        "Sicheng Yang",
+        "Hongqiu Wang",
+        "Haipeng Zhou",
+        "Fei Song",
+        "Jiashu Xu",
+        "Rui Tang",
+        "Long Bai",
+        "Guang Yang",
+        "Nassir Navab",
+        "Yike Guo",
+        "Lei Zhu"
+      ],
+      "day": "2026-12-24",
+      "primary": "multimodal-vision",
+      "published": "2026-12-23",
+      "scores": {
+        "multimodal-vision": 1
+      },
+      "survey": false,
+      "title": "SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation",
+      "topics": {
+        "multimodal-vision": [
+          "多模态模型"
+        ]
+      }
+    },
+    "2612.39476": {
+      "authors": [
+        "Yue Yin",
+        "Dylan Campbell"
+      ],
+      "day": "2026-12-24",
+      "primary": "multimodal-vision",
+      "published": "2026-12-23",
+      "scores": {
+        "multimodal-vision": 1
+      },
+      "survey": false,
+      "title": "Glassmaker: Reconstructing Complex Transparent Objects From Images",
+      "topics": {
+        "multimodal-vision": [
+          "多模态模型"
+        ]
+      }
+    },
+    "2612.39491": {
+      "authors": [
+        "Jiaxiang Zou",
+        "Yonghao Chen",
+        "Rui Meng",
+        "Ruilong Wu",
+        "Xinyu Chen"
+      ],
+      "day": "2026-12-24",
+      "primary": "ai-infrastructure",
+      "published": "2026-12-23",
+      "scores": {
+        "ai-infrastructure": 3
+      },
+      "survey": false,
+      "title": "TensorBridge: Bridging Microscaled FP4 Weights to FP8 Tensor Cores for LLM Serving",
+      "topics": {
+        "ai-infrastructure": [
+          "推理/服务"
+        ]
+      }
+    },
+    "2612.39510": {
+      "authors": [
+        "Yifei Xu",
+        "Rakshanda Agarwal",
+        "Leonardo de Oliveira Nunes",
+        "Emre Kıcıman",
+        "Ranveer Chandra",
+        "Tusher Chakraborty"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 1
+      },
+      "survey": false,
+      "title": "S1bylSense: Recursive Verifier Improvement with System 1 as Compute Investor",
+      "topics": {
+        "llm": [
+          "检索/智能体"
+        ]
+      }
+    },
+    "2612.39576": {
+      "authors": [
+        "Haoran Qin",
+        "Yunzhi Wu",
+        "Minghui Lin",
+        "Shu Wang",
+        "Anpei Chen"
+      ],
+      "day": "2026-12-24",
+      "primary": "embodied-ai",
+      "published": "2026-12-23",
+      "scores": {
+        "embodied-ai": 3
+      },
+      "survey": false,
+      "title": "PrintTac: Reproducible Tactile Fingertips for Scalable Robot Learning",
+      "topics": {
+        "embodied-ai": [
+          "机器人操作/VLA"
+        ]
+      }
+    },
+    "2612.39578": {
+      "authors": [
+        "Yuxue Yang",
+        "Chenjie Cao",
+        "Yisu Zhang",
+        "Xuhui Zuo",
+        "Yuyang Yin",
+        "Junta Wu",
+        "Lue Fan",
+        "Chunchao Guo",
+        "Tengfei Wang",
+        "Zhaoxiang Zhang"
+      ],
+      "day": "2026-12-24",
+      "primary": "multimodal-vision",
+      "published": "2026-12-23",
+      "scores": {
+        "multimodal-vision": 1
+      },
+      "survey": false,
+      "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+      "topics": {
+        "multimodal-vision": [
+          "三维视觉/图像视频"
+        ]
+      }
+    },
+    "2612.39579": {
+      "authors": [
+        "Zhuofan Zhao",
+        "Yang Xu",
+        "Hongli Xu",
+        "Yonghai Gong"
+      ],
+      "day": "2026-12-24",
+      "primary": "ai-infrastructure",
+      "published": "2026-12-23",
+      "scores": {
+        "ai-infrastructure": 7
+      },
+      "survey": false,
+      "title": "SluiceKV: Coordinating KV Cache I/O and GPU Admission in LLM Serving",
+      "topics": {
+        "ai-infrastructure": [
+          "推理/服务"
+        ]
+      }
+    },
+    "2612.39591": {
+      "authors": [
+        "Chia Wei Fong",
+        "Matthew Wicker"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 2
+      },
+      "survey": false,
+      "title": "Positional Inference for Stronger Attacks on Language Models",
+      "topics": {
+        "llm": [
+          "语言模型/训练"
+        ]
+      }
+    },
+    "2612.39601": {
+      "authors": [
+        "San Kim",
+        "Jihyun Lee",
+        "Yejin Jeon",
+        "Xiaoyuan Yi",
+        "Xing Xie"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 6
+      },
+      "survey": false,
+      "title": "SIEVE: Schema-Adaptive Moral Evidence Selection for Large Language Models",
+      "topics": {
+        "llm": [
+          "语言模型/训练"
+        ]
+      }
+    },
+    "2612.39604": {
+      "authors": [
+        "Zhengxuan Wei",
+        "Hanzhuo Huang",
+        "Xinghui Li",
+        "Xu Guo",
+        "Xunzhi Xiang",
+        "Zixuan Duan",
+        "Yucheng Wang",
+        "Qi Fan"
+      ],
+      "day": "2026-12-24",
+      "primary": "multimodal-vision",
+      "published": "2026-12-23",
+      "scores": {
+        "multimodal-vision": 1
+      },
+      "survey": false,
+      "title": "Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs",
+      "topics": {
+        "multimodal-vision": [
+          "三维视觉/图像视频"
+        ]
+      }
+    },
+    "2612.39637": {
+      "authors": [
+        "Yuyang Liu",
+        "Meng Cao",
+        "Jian Zhang",
+        "Haoze Zhao"
+      ],
+      "day": "2026-12-24",
+      "primary": "multimodal-vision",
+      "published": "2026-12-23",
+      "scores": {
+        "multimodal-vision": 1
+      },
+      "survey": false,
+      "title": "SPAR: Learning VLM Risk from Structured Peer Agreement",
+      "topics": {
+        "multimodal-vision": [
+          "多模态模型"
+        ]
+      }
+    },
+    "2612.39639": {
+      "authors": [
+        "Xingting Li",
+        "Yifan Han",
+        "Yue Yuan",
+        "Wei Hou",
+        "Han Liu",
+        "Congsheng Xu",
+        "Chuqiao Lyu",
+        "Shoujie Li",
+        "Wenbo Ding"
+      ],
+      "day": "2026-12-24",
+      "primary": "embodied-ai",
+      "published": "2026-12-23",
+      "scores": {
+        "embodied-ai": 3
+      },
+      "survey": false,
+      "title": "TacSpace: Kinematic Hand-Cloud Querying with Spatial Tactile-Geometric Fusion for Contact-Rich Dexterous Manipulation",
+      "topics": {
+        "embodied-ai": [
+          "机器人操作/VLA"
+        ]
+      }
+    },
+    "2612.39676": {
+      "authors": [
+        "Zheng Wei Lim",
+        "Ivan Titov"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "ai-infrastructure": 1,
+        "llm": 2
+      },
+      "survey": false,
+      "title": "Learning Efficient Linguistic Protocols for Agent Communication",
+      "topics": {
+        "ai-infrastructure": [
+          "推理/服务"
+        ],
+        "llm": [
+          "语言模型/训练",
+          "检索/智能体"
+        ]
+      }
+    },
+    "2612.39690": {
+      "authors": [
+        "Leszek Sliwko"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 2
+      },
+      "survey": false,
+      "title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
+      "topics": {
+        "llm": [
+          "语言模型/训练"
+        ]
+      }
+    },
+    "2612.39727": {
+      "authors": [
+        "Maxwell Bolt",
+        "Maurice Reimer",
+        "Ilias Bilionis"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "interdisciplinary": 1,
+        "llm": 2
+      },
+      "survey": false,
+      "title": "A harness for evaluating coding agents that build surrogate models",
+      "topics": {
+        "interdisciplinary": [
+          "科学计算/数字孪生"
+        ],
+        "llm": [
+          "语言模型/训练"
+        ]
+      }
+    },
+    "2612.39729": {
+      "authors": [
+        "Chihan Cui",
+        "Yang Zhou",
+        "Ming Liu"
+      ],
+      "day": "2026-12-24",
+      "primary": "ai-infrastructure",
+      "published": "2026-12-23",
+      "scores": {
+        "ai-infrastructure": 3,
+        "chips-hardware": 3
+      },
+      "survey": false,
+      "title": "Characterizing and Optimizing LLM Serving on Chiplet GPUs",
+      "topics": {
+        "ai-infrastructure": [
+          "推理/服务"
+        ],
+        "chips-hardware": [
+          "芯片架构/数字电路"
+        ]
+      }
+    },
+    "2612.39744": {
+      "authors": [
+        "Lennart Röstel",
+        "Johannes Pitz",
+        "Leon Sievers",
+        "Berthold Bäuml"
+      ],
+      "day": "2026-12-24",
+      "primary": "embodied-ai",
+      "published": "2026-12-23",
+      "scores": {
+        "embodied-ai": 1
+      },
+      "survey": false,
+      "title": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses",
+      "topics": {
+        "embodied-ai": [
+          "机器人操作/VLA"
+        ]
+      }
+    },
+    "2612.39768": {
+      "authors": [
+        "Yen-Jen Wang",
+        "Shuying Deng",
+        "Haozhe Jiang",
+        "S. Shankar Sastry",
+        "Haozhi Qi",
+        "Pieter Abbeel"
+      ],
+      "day": "2026-12-24",
+      "primary": "embodied-ai",
+      "published": "2026-12-23",
+      "scores": {
+        "embodied-ai": 1
+      },
+      "survey": false,
+      "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+      "topics": {
+        "embodied-ai": [
+          "机器人操作/VLA"
+        ]
+      }
+    },
+    "2612.39769": {
+      "authors": [
+        "Weijie Lyu",
+        "Dingyi Dai",
+        "Ming-Hsuan Yang"
+      ],
+      "day": "2026-12-24",
+      "primary": "llm",
+      "published": "2026-12-23",
+      "scores": {
+        "llm": 1
+      },
+      "survey": false,
+      "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
+      "topics": {
+        "llm": [
+          "检索/智能体"
         ]
       }
     }
